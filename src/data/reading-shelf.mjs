@@ -47,6 +47,8 @@ export const readingShelf = {
 };
 
 for (const shelf of Object.values(readingShelf)) {
+  // George R. R. Martin's linked series stays in publication order.
+  if (shelf.collection === 'A Song of Ice and Fire') continue;
   for (const group of ['read', 'current', 'horizon']) shelf[group]?.sort(compareText);
 }
 
