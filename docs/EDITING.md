@@ -48,7 +48,9 @@ Copy the original PDF into `public/assets/poetry/`, matching its `pdf` URL. Rebu
 
 Open `src/data/poem-readings.mjs` and use the same slug as in `poems.mjs`. Give each poem a `reflection` array with one paragraph per entry. For Hindi poems also provide `roman` and `english` text. Match the original lines and separate stanzas with a blank line. Skip stanzas marked `lang: 'en'` in both versions. The build reuses them verbatim and checks that each Hindi stanza has the same number of lines in all three versions.
 
-Original, Roman and English work without JavaScript. Reading Mode is available on individual poems. The browser saves only text size and spacing for the reader. Press Escape or select Exit to return to the usual layout. The controls live in `src/pages/poem.mjs`, `src/scripts/reader.js` and `src/styles/poetry.css`.
+The **Hindi + English** view places each English meaning below the matching Devanagari line. It draws from the English version and shows original English stanzas only once. Where the English wording needs to change to match the Hindi line break, add a `lineMeanings` entry to that poem in `src/data/poem-readings.mjs`. Use the exact original Hindi line, including punctuation, as the key and the English meaning as the value. The build flags unmatched keys.
+
+All four versions work without JavaScript. Reading Mode is available on individual poems. The browser saves only text size and spacing for the reader. Press Escape or select Exit to return to the usual layout. The controls live in `src/pages/poem.mjs`, `src/scripts/reader.js` and `src/styles/poetry.css`.
 
 ## Browsing a growing collection
 

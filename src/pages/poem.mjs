@@ -21,9 +21,19 @@ function readingTools() {
   </div>`;
 }
 
+function stanzaText({ lines, meanings, lang, coda }) {
+  const verses = lines.map((line, i) => {
+    const original = `<span class="poem-line">${esc(line)}</span>`;
+    if (!meanings) return original;
+    return `<span class="poem-pair">${original}
+      <span class="poem-line poem-meaning" lang="en">${esc(meanings[i])}</span></span>`;
+  });
+  return `<p class="poem-stanza${coda ? ' poem-coda' : ''}"${lang ? ` lang="${lang}"` : ''}>${verses.join('\n')}</p>`;
+}
+
 function editionText({ id, label, lang, stanzas }) {
   return `<div class="poem-verses edition-${id}" lang="${lang}" role="region" aria-label="${label}">
-    ${stanzas.map(stanza => `<p class="poem-stanza${stanza.coda ? ' poem-coda' : ''}"${stanza.lang ? ` lang="${stanza.lang}"` : ''}>${stanza.lines.map(line => `<span class="poem-line">${esc(line)}</span>`).join('\n')}</p>`).join('')}
+    ${stanzas.map(stanzaText).join('')}
   </div>`;
 }
 

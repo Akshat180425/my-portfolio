@@ -2,6 +2,10 @@
 // Blank lines divide stanzas. Each line corresponds to a line of the Hindi text.
 const readings = {
   hijr: {
+    lineMeanings: {
+      'जिस के कारण मेरा पिंदार इमरोज़ ज़िंदा नहीं,': 'It was for her that my pride died today.',
+      'जानूंगा वो कली जा कर खिलती कहाँ है।': 'I want to know where that bud will bloom.',
+    },
     roman: `Main khud chala jaaunga, tera sukoon barkaraar rahe,
 Chura loonga ye aankhein, tera sukoon barkaraar rahe.
 Jo harf dil se zabaan tak aa na paaye kabhi,
@@ -70,6 +74,10 @@ I’ll make a home of separation. May your peace be undisturbed.`,
     ],
   },
   'aaj-aur-kal': {
+    lineMeanings: {
+      'और वक़्त के इस खेल में वक़्त से न हारा हो,': 'In this game, has anything withstood time?',
+      'ऐसा हमारे दिल का कोई तार न रहा।।': 'Not a single string of my heart.',
+    },
     roman: `Aaj ki mulaaqaaton aur kal ki yaadon mein,
 Ye aaj-kal ka waqt kuch is tarah beeta hai,
 Ki waqt ke baare mein mein socha toh waqt ka ikhtiyaar na raha,
@@ -270,6 +278,12 @@ I’ll take pride in this much, that even my sorrow came from you.`,
     ],
   },
   kaash: {
+    lineMeanings: {
+      'फ़क़त नज़रें मिला लेने से हमारी बातें हो जाती हैं,': 'Our eyes meet and we’ve said it all.',
+      'उन्हें भी हमारी आदत हुआ करती थी।': 'They, too, had grown used to having me around.',
+      'बस यही ग़म है कि एक इशारा तो किया होता,': 'I only wish you’d given me a sign.',
+      'हम आपके नाम अपनी रूह कुर्बां करा जाते।': 'I would have given my soul for you.',
+    },
     roman: `Ki woh aansuon se pehle meri udaasi mein,
 Apni shafqat ka saaya liye,
 Mere paas chala aata hai.
@@ -396,6 +410,10 @@ if only you, too, could give me shelter in your heart.`,
     ],
   },
   musafir: {
+    lineMeanings: {
+      'राह में तुझको पथिक ओ, अनेकों पत्थर आएंगे,': 'Traveller, many stones will lie in your path.',
+      'पड़ चुके हैं पैरों में जो छाले, वो भी छिल जाएंगे।': 'Even the blisters on your feet will be rubbed raw.',
+    },
     roman: `Raah mein tujhko pathik o, anekon patthar aayenge,
 Pad chuke hain pairon mein jo chhaale, woh bhi chhil jaayenge.
 Tu na thakna, tu na rukna, bas adig ho chalte rehna,
@@ -606,13 +624,31 @@ function alternate(poem, value, lang) {
   return stanzas;
 }
 
+// A literary reading may move an image across a line break. Keep those
+// exceptions beside the poem and reuse the English edition for the rest.
+function pairedStanzas(poem, english, lineMeanings = {}) {
+  const unused = new Set(Object.keys(lineMeanings));
+  const paired = poem.stanzas.map((stanza, i) => {
+    if (stanza.lang === 'en') return stanza;
+    const meanings = stanza.lines.map((line, j) => {
+      unused.delete(line);
+      return lineMeanings[line] ?? english[i].lines[j];
+    });
+    return { ...stanza, meanings };
+  });
+  if (unused.size) throw Error(`Unmatched Hindi line in ${poem.slug}: ${[...unused][0]}`);
+  return paired;
+}
+
 export function poemReading(poem) {
   const reading = readings[poem.slug];
   const editions = [{ id: 'original', label: 'Original', lang: poem.lang, stanzas: poem.stanzas }];
   if (poem.lang === 'hi' && reading) {
+    const english = alternate(poem, reading.english, 'en');
     editions.push(
       { id: 'roman', label: 'Roman', lang: 'hi-Latn', stanzas: alternate(poem, reading.roman, 'hi-Latn') },
-      { id: 'english', label: 'English', lang: 'en', stanzas: alternate(poem, reading.english, 'en') },
+      { id: 'english', label: 'English', lang: 'en', stanzas: english },
+      { id: 'paired', label: 'Hindi + English', lang: 'hi', stanzas: pairedStanzas(poem, english, reading.lineMeanings) },
     );
   }
   return { editions, reflection: reading?.reflection ?? [] };
