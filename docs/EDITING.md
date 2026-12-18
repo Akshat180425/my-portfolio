@@ -9,7 +9,7 @@
 - Project studies: edit `src/data/case-studies.mjs`. The three pages share `src/pages/project.mjs`, with separate introductions, product journeys, architecture, engineering challenges, next questions, and pinned source references.
 - Teaching and internship: edit `src/pages/teaching.mjs` and `src/pages/internship.mjs`. The original lecture files live under `public/assets/teaching/`.
 - Edit the text, featured question and short piece for Now in `src/pages/now.mjs`. Change the `title` and `artist` of `personal.currentListening` in `src/data/content.mjs` and set `updated` in `src/data/present.mjs` to the date of your revision.
-- For **Of Late**, keep four dated links in `additions` in `src/data/present.mjs`. Use YYYY-MM-DD and a path beginning with `/`. The homepage shows the newest four, keeping your order for ties. Replace older entries as you go.
+- For **Of Late**, keep three dated links in `additions` in `src/data/present.mjs`. Use YYYY-MM-DD and a path beginning with `/`. The homepage shows the three newest links with the month and year. It uses the full dates for sorting and keeps your order for ties. Replace older entries as you go.
 - Playlist: update `personal.playlistUrl`. It becomes a link on the Listening Room page.
 - Personal introduction: update `personal.about`.
 - Library: edit `libraryNotes`, using the exact entry name as its key. Use `{ type: 'quote', text, attribution, source }` for a sourced quotation, `{ type: 'question', text }` for a reflection question, or `{ type: 'note', text }` for your own prose. Every entry opens under “What stayed with me”; search includes these notes.

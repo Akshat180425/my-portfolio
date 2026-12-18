@@ -7,7 +7,7 @@ function ofLate() {
   return `<section class="of-late wrap" aria-labelledby="late-title">
     <div>${eyebrow('04 / Recent additions')}<h2 id="late-title">Of <em>Late.</em></h2></div>
     <ul>${additions.map(item => `<li><a href="${esc(item.href)}">
-      <time datetime="${item.date}">${displayDate(item.date)}</time>
+      <time datetime="${item.date.slice(0, 7)}">${displayDate(item.date, false)}</time>
       <span class="late-title">${esc(item.title)}</span>
       <span class="late-section">${esc(item.section)}</span>${arrow}
     </a></li>`).join('')}</ul>

@@ -279,7 +279,7 @@
 .of-late .eyebrow { margin: 2px 0 16px; }
 .of-late ul { margin: 0; list-style: none; padding: 0; }
 .of-late li + li { border-top: 1px solid var(--line); }
-.of-late a { display: grid; grid-template-columns: 78px 1fr auto 18px; gap: 18px; align-items: center; padding-block: 21px; }
+.of-late a { display: grid; grid-template-columns: 86px 1fr auto 18px; gap: 18px; align-items: center; padding-block: 21px; }
 .of-late li:first-child a { padding-top: 0; }
 .of-late li:last-child a { padding-bottom: 0; }
 .of-late time, .late-section { font-size: 10px; color: var(--muted); }
