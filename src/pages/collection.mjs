@@ -7,9 +7,9 @@ import { poemCard, fragmentCard, pagination } from '../components/writing.mjs';
 import { compareText } from '../utils/sort.mjs';
 
 export const collections = {
-  poems: { title: 'Poems', subtitle: 'A little of what<br><em>words can hold.</em>', description: 'Poems in English and Hindi. Read the Hindi poems in Devanagari, Roman script or English. Choose Hindi + English to see each line with its meaning.', entries: poems, render: poemCard, category: p => p.language, search: p => {
+  poems: { title: 'Poems', subtitle: 'A little of what<br><em>words can hold.</em>', description: 'Poems in English and Hindi. Read the Hindi poems in Devanagari or Roman script.', entries: poems, render: poemCard, category: p => p.language, search: p => {
     const { editions, reflection } = poemReading(p);
-    const lines = editions.flatMap(e => e.stanzas.flatMap(s => s.meanings ?? s.lines));
+    const lines = editions.flatMap(e => e.stanzas.flatMap(s => s.lines));
     return [p.title, ...new Set(lines), ...reflection].join(' ');
   }, filterLabel: 'language' },
   fragments: { title: 'Lines that linger', subtitle: 'Some thoughts arrive<br><em>a few lines at a time.</em>', description: 'On love, becoming, and the quiet work of self-respect. Short pieces from my own margins.', entries: fragments, render: fragmentCard, category: f => f.category, search: f => `${f.text} ${reflectionSearchText(fragmentReflections[f.slug])}`, filterLabel: 'theme' },

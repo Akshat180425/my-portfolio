@@ -96,24 +96,9 @@
   padding-top: 36px;
 }
 #version-original:checked ~ .edition-original,
-#version-roman:checked ~ .edition-roman,
-#version-english:checked ~ .edition-english,
-#version-paired:checked ~ .edition-paired { display: block; }
+#version-roman:checked ~ .edition-roman { display: block; }
 .poem-heading:has(+ .poem-editions) { margin-bottom: 0; padding-bottom: 24px; border-bottom: 0; }
 .poem-line { overflow-wrap: anywhere; }
-.poem-pair { display: block; break-inside: avoid; line-height: 1.7; }
-.poem-pair + .poem-pair { margin-top: .95em; }
-.poem-meaning {
-  font-family: var(--serif);
-  font-style: italic;
-  color: var(--body);
-  font-size: 1.04em;
-  line-height: 1.42;
-}
-.edition-paired .poem-stanza:lang(hi) { margin-bottom: 2.3em; }
-.reading-mode .relaxed .poem-pair { line-height: 2.05; }
-.reading-mode .relaxed .poem-meaning { line-height: 1.8; }
-.reading-mode .relaxed .poem-pair + .poem-pair { margin-top: 1.2em; }
 .poem-endmark { display: block; margin-bottom: 42px; }
 .poem-reflection {
   border-top: 1px solid var(--line);
@@ -176,8 +161,6 @@
   .poem-reading { padding-top: 30px; }
 }
 @media (max-width: 490px) {
-  .poem-editions { justify-content: space-between; column-gap: 8px; }
-  .poem-editions > label { font-size: 12px; }
   .reader-tools button { font-size: 11px; padding-inline: 7px; }
   .reader-tools [data-spacing] span { display: block; margin: 2px 0 0; font-size: 10px; }
   .reader-tools [data-size] { min-width: 38px; }

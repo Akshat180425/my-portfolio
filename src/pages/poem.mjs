@@ -21,13 +21,8 @@ function readingTools() {
   </div>`;
 }
 
-function stanzaText({ lines, meanings, lang, coda }) {
-  const verses = lines.map((line, i) => {
-    const original = `<span class="poem-line">${esc(line)}</span>`;
-    if (!meanings) return original;
-    return `<span class="poem-pair">${original}
-      <span class="poem-line poem-meaning" lang="en">${esc(meanings[i])}</span></span>`;
-  });
+function stanzaText({ lines, lang, coda }) {
+  const verses = lines.map(line => `<span class="poem-line">${esc(line)}</span>`);
   return `<p class="poem-stanza${coda ? ' poem-coda' : ''}"${lang ? ` lang="${lang}"` : ''}>${verses.join('\n')}</p>`;
 }
 

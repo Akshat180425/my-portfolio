@@ -54,7 +54,7 @@ for (const poem of poems) {
   }
   documents.push([`marginalia/${poem.slug}/index.html`, shell('marginalia', poemPage(poem), {
     reader: true, title: `${poem.title} — A poem by Akshat Bawa`,
-    description: `${poem.title}, an original poem in ${poem.language} by Akshat Bawa. ${poem.lang === 'hi' ? 'Read in Devanagari, Roman Hindi or English, or follow the Hindi with a line-by-line translation.' : 'Explore the poem and its reflection in Marginalia.'}`,
+    description: `${poem.title}, an original poem in ${poem.language} by Akshat Bawa. ${poem.lang === 'hi' ? 'Read in Devanagari or Roman script.' : 'Explore the poem and its reflection in Marginalia.'}`,
     path: poemPath(poem),
   })]);
 }

@@ -17,7 +17,7 @@ I'm a final-year Mathematics and Computing undergraduate at **IIT Ropar**, Class
 | [Experience](https://akshat180425.github.io/my-portfolio/experience/) | Professional experience, teaching materials, and my contribution to Unilic. |
 | [Library](https://akshat180425.github.io/my-portfolio/library/) | Writers, philosophers, books read and on the horizon, and passages that stay. |
 | [Listening Room](https://akshat180425.github.io/my-portfolio/listening-room/) | Favourite artists, songs, and a playlist. |
-| [Marginalia](https://akshat180425.github.io/my-portfolio/marginalia/) | Original poetry and **Lines that linger**. Read each Hindi poem in Devanagari, in Roman script, in English or with an English translation beneath each line. |
+| [Marginalia](https://akshat180425.github.io/my-portfolio/marginalia/) | Original poetry and **Lines that linger**. Read each Hindi poem in Devanagari or Roman script. |
 | [Now](https://akshat180425.github.io/my-portfolio/now/) | What I’m working on, reading, and thinking about. |
 | [Projects](https://akshat180425.github.io/my-portfolio/projects/) | Detailed project studies, technical choices, and engineering challenges. |
 | [Resume](https://akshat180425.github.io/my-portfolio/assets/Resume.pdf) | My public résumé, as a PDF. |

@@ -28,7 +28,7 @@ Portfolio/
 │   ├── config/site.mjs         Site URL and navigation
 │   ├── data/content.mjs        Profile, projects, experience, books, songs
 │   ├── data/poems.mjs          Original poems, stanzas, languages, PDF links
-│   ├── data/poem-readings.mjs  Roman and English versions and reflections
+│   ├── data/poem-readings.mjs  Roman transliterations and reflections
 │   ├── data/reading-shelf.mjs  Reading lists and links to authors
 │   ├── data/present.mjs        Current book, Now date and Of Late links
 │   ├── data/fragments.mjs      Original short writing and collection paths
@@ -92,7 +92,7 @@ Begin with `src/data/content.mjs` for personal content. Each page's layout is in
 
 Main pages: Home, About, Experience, Projects, Library, Listening Room, Marginalia, Now, and Contact. Convo, Ledgerly, and TradeScope have individual studies under `/projects/`. AWaDH and Evizen AI have pages under `/experience/`. Primary navigation offers Projects, Experience and Marginalia. The Index includes all nine chapters and Resume.
 
-Marginalia contains ten poems: **Aaj Aur Kal**, **Ek Dafaa**, **Hijr**, **Kaash**, **Karan**, **Lost**, **Musafir**, **Roobaroo**, **Rooh**, and **To You**. Each has a reading page and an original PDF download. **Lines that linger** contains 20 original short pieces. Both collections are searchable, filterable, and paginated, with six entries visible per page. Poems are alphabetical; short pieces have a saved shuffled order and no individual titles. Static pagination works without JavaScript. Each poem has a Beneath the Words reflection and a Reading Mode with local text size and spacing preferences. The eight Hindi poems offer Roman transliterations, English interpretations and a Hindi + English view that pairs each Devanagari line with its meaning. Original English closing passages are reused in every version. Add poems in `src/data/poems.mjs` and short writing in `src/data/fragments.mjs`; the build generates the required pages and sitemap entries automatically.
+Marginalia contains ten poems: **Aaj Aur Kal**, **Ek Dafaa**, **Hijr**, **Kaash**, **Karan**, **Lost**, **Musafir**, **Roobaroo**, **Rooh**, and **To You**. Each has a reading page and an original PDF download. **Lines that linger** contains 20 original short pieces. Both collections are searchable, filterable, and paginated, with six entries visible per page. Poems are alphabetical; short pieces have a saved shuffled order and no individual titles. Static pagination works without JavaScript. Each poem has a Beneath the Words reflection and a Reading Mode with local text size and spacing preferences. The eight Hindi poems offer Original and Roman views. Both preserve the original English closing passages. Add poems in `src/data/poems.mjs` and short writing in `src/data/fragments.mjs`; the build generates the required pages and sitemap entries automatically.
 
 The current build generates 30 content pages, three legacy pagination aliases, and a 404 page. Canonical URLs and the sitemap include the detail and collection routes. The original ten poem URLs remain unchanged.
 
