@@ -9,7 +9,7 @@ export const updated = '2026-12-18';
 export const additions = [
   { date: '2026-12-18', section: 'Poetry', title: 'Hijr in Hindi, Roman and English', href: '/marginalia/hijr/' },
   { date: '2026-12-18', section: 'Marginalia', title: 'Beneath the Words · Lost', href: '/marginalia/lost/#beneath-the-words' },
-  { date: '2026-12-18', section: 'Now', title: 'A question about coming home', href: '/now/#question' },
+  { date: '2026-12-18', section: 'Now', title: 'A question about identity', href: '/now/#question' },
 ].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
 
 export function displayDate(date, includeDay = true) {

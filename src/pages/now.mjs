@@ -1,4 +1,4 @@
-import { personal, libraryNotes } from '../data/content.mjs';
+import { personal } from '../data/content.mjs';
 import { authorAnchor } from '../data/reading-shelf.mjs';
 import { currentBook, updated, displayDate } from '../data/present.mjs';
 import { pageHead, esc, link, eyebrow } from '../components/ui.mjs';
@@ -12,18 +12,18 @@ export default function nowPage() {
         <p>I’m in the last year of my Mathematics and Computing degree at IIT Ropar. It’s strange how much of a place you come to know by heart in the time it takes to finish a degree.</p>
         ${link('/about/', 'A little about me')}
       </article>
-      <article>${eyebrow('02 / What I’m working on')}<h2>A poem in two languages.</h2>
-        <p>I’ve been making a little more room for poetry here. You can now read my Hindi poems in Devanagari, follow their sound in Roman script, or read an English interpretation.</p>
-        <p>In <em>Hijr</em>, the same wish comes back again and again. What happens to the sound of that wish when the words change?</p>
-        ${link('/marginalia/hijr/', 'Read Hijr')}
+      <article>${eyebrow('02 / What I’m working on')}<h2>A first collection.</h2>
+        <p>I’m thinking about bringing my poems together in a collection. I keep imagining one particular turn of the page.</p>
+        <p>At the end of <em>Hijr</em>, the word “Lost” is part of a farewell. Turn the page and there it is again, this time as the title of the next poem.</p>
+        ${link('/marginalia/poems/', 'Read the poems')}
       </article>
       <article>${eyebrow('03 / What I’m learning')}<h2>Wheat, six months from now.</h2>
         <p>I’m studying finance, with a particular interest in futures and international markets. Imagine a miller in Cairo buying wheat for delivery in six months. How much difference could a forecast of rain in Kansas make to the price they’re willing to pay today?</p>
         ${link('/projects/tradescope/', 'Explore my trading simulator, TradeScope')}
       </article>
-      <article id="question">${eyebrow('04 / A question I’m carrying')}<h2>${esc(libraryNotes.Homer.text)}</h2>
-        <p>It’s a question I left beside Homer in the Library. It feels a little different to ask it in my last year here.</p>
-        ${link('/library/#homer', 'Read the note on Homer')}
+      <article id="question">${eyebrow('04 / A question I’m carrying')}<h2>How much of who I am is a consequence of who I once needed to be?</h2>
+        <p>The next time I catch myself saying, “That’s just how I am,” I’d like to pause and try finishing a different sentence.</p>
+        <p><em>“I first learnt to be this way when…”</em></p>
       </article>
     </div>
     <aside class="now-sidebar" aria-label="Between the work">
