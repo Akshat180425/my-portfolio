@@ -31,14 +31,17 @@ Zara aur jata loonga, tera sukoon barkaraar rahe,
 Main khud chala jaaunga, tera sukoon barkaraar rahe,
 Main hijr apna loonga, tera sukoon barkaraar rahe.`,
     reflection: [
-      'There is a small betrayal in the word “magar”, or “but”. The speaker has just blessed the hands that will touch the beloved’s hair. Now he wants to see them. Somewhere in the lines of those palms there must be a place where two lives met and his own was left out.',
-      'Each return to “tera sukoon barkaraar rahe” sounds a little more difficult. By the end, the speaker has found a way to leave. He still signs the poem “Still Yours.”',
+      "There is a quiet tragedy in a love that chooses its own absence for the beloved’s peace. The heart, once a barren land brought to life by another’s rains, must now persuade itself to endure the drought again, concealing its unspoken confessions and dismantling the very home it had built for someone who will never inhabit it.",
+      "Yet beneath the grace of this surrender lies the anguish of a defeated heart. It wishes the beloved tenderness in another’s embrace, even as it wonders what the lines of another’s palms possessed that its own were denied. For how does one reconcile the sincerity of a lifetime’s wishes with the cruelty of a destiny that grants them to someone else?",
+      "Perhaps the most agonising farewell is not the one in which love ceases to exist, but the one in which it must learn to exist in silence, where longing becomes a solitary inheritance, grief an unspoken companion, and the beloved’s happiness the last surviving prayer of a heart that no longer has a place in her world.",
     ],
   },
   lost: {
     reflection: [
-      'The chairs are empty, but the first real interruption comes from someone who still expects the speaker to know how the others are doing. For an instant, that ordinary question brings everyone back into the room.',
-      '“And then I’m lost again” gets a whole stanza to itself. When the line returns, the speaker stops trying to get out of the memory. The last two sentences give the absent and the present an equal share of the page. “They stay. So do I.”',
+      "Absence has a peculiar way of making itself present. An empty chair, a familiar path, or an innocent question can awaken an entire world of recollections. Places cease to be merely places; they become silent custodians of the laughter, affection, and companionship they once witnessed.",
+      "The mind, in its attempts to escape remembrance, finds itself returning to the very memories it seeks to evade. Even the simplest pleasures lose their essence, for perhaps their beauty never resided entirely within them, but in the souls with whom they were shared. And when the world continues to recognise us in relation to those who are absent, we are reminded of how profoundly our identities have become intertwined.",
+      "Yet beneath this melancholy lies a quiet willingness to remain lost. There is no resentment towards these recollections, for the sorrow they awaken is also a testament to the happiness they preserve.",
+      "Perhaps some memories are not meant to be escaped, nor some absences meant to be overcome. Like flowers blooming in the shadows, they continue to inhabit the quieter corners of our existence, reminding us that companionship need not always be a matter of physical presence. Sometimes, to lose oneself in the remembrance of others is simply another way of being with them.",
     ],
   },
   'aaj-aur-kal': {
@@ -90,8 +93,8 @@ Hamaara aaj bhi adhoora hai, aur hoga kal bhi poora nahin,
 Bas antar itna hi hai hamaare aaj aur kal mein,
 Hum aaj ke aansu chhupa nahin sakte, aur kal ka pyaar aapko jata nahin sakte.`,
     reflection: [
-      'In Hindi, “kal” can mean yesterday or tomorrow. The very first line puts a meeting beside a memory and lets the reader decide which way time is running. There is a peculiar grief in sitting with someone and already knowing how you will miss them.',
-      'The last stanza makes a precise distinction. Today the feeling shows in spite of every effort to hide it. Tomorrow, when the speaker might finally be ready to say it, the listener will be gone.',
+      "Time, in its relentless passage, may untangle the paths of those whose hearts it once intertwined, but some bonds transcend the tyranny of time. Beneath the shadow of impending separation lies the warmth of a thousand cherished moments, the silent trembling of heartstrings, and the hope that somewhere, beneath the same stars, a shared memory will awaken two hearts.",
+      "For what the lips fail to confess, the eyes struggle to conceal; and what tomorrow may take away, yesterday shall forever preserve. Perhaps the greatest tragedy of affection is not the distance that follows, but the abundance of love that remains, with neither the time to express it nor the words to contain it.",
     ],
   },
   'ek-dafaa': {
@@ -123,8 +126,9 @@ Ki tum kabhi ek dafaa
 Dil ki baat keh kar toh dekho,
 Din ko raat keh kar toh dekho.`,
     reflection: [
-      'Everyone is waiting for the moon except the person telling us how beautiful it is. That small difference in where people are looking is the whole distance between the speaker and the beloved.',
-      'At first, calling day night sounds like a playful test of devotion. After “even if it’s a lie”, the same invitation is harder to hear. The speaker is willing to believe the impossible for the length of a sentence.',
+      "Love, in its purest form, is an act of worship, and faith in the beloved becomes its most sacred prayer. Such is the surrender of a heart in love that even the immutable truths of the universe may yield to a single utterance from the beloved. For what splendour could the moon possibly offer to eyes that have already found their universe in another?",
+      "Yet beneath this boundless devotion lies a tender longing, not for grand promises, but for a fleeting glance, a whispered confession, an assurance, however fragile, that the heart does not dream alone. For even amidst the unyielding rocks of uncertainty, the river of love continues to flow, carrying the hope that two wandering shadows might someday become one.",
+      "Perhaps that is the beautiful vulnerability of love, to place one's eternity in another's hands, and to wait, beneath the patient heavens, for a single word that could make even the impossible feel destined.",
     ],
   },
   karan: {
@@ -146,8 +150,10 @@ Ek ashk aa jaane par hum zikr-e-khata do baar karenge.
 Tum jaao, yahi munaasib hai, raqeeb mukammal kare Khuda,
 Humein tum se ranj bhi mil paaya, hum is hi ka ahankaar karenge.`,
     reflection: [
-      'The opening warning works both ways. Someone trying to mend a broken thing may be cut by it. So may the person who has to hold the pieces together while an explanation is offered.',
-      'One verb does two jobs in “chhod kar bhi”. Leaving is an act the speaker can perform, and a feeling he cannot finish. The English ending imagines standing in his own name. The dedication that follows still gives the poem away.',
+      "Not every broken thing longs to be mended, for some fractures become the very boundaries of one's dignity. There comes a moment when the heart, despite the immensity of its affection, must refuse reconciliation, not because love has diminished, but because forgiveness would demand the betrayal of one's own conscience.",
+      "Yet the heart remains a prisoner of its own contradictions. It refuses to welcome the beloved back, but cannot persuade her memories to leave. The river of love continues along its course, even when its shores no longer meet. Such is the paradox of wounded affection, to relinquish someone's presence without ever quite relinquishing their place within oneself.",
+      "Beneath the bitterness of betrayal survives a strange tenderness: a prayer for the beloved's happiness, an unreasoning hope of being remembered at one's final farewell, and a quiet pride in having received even sorrow from someone once so dear. But this tenderness is no longer an invitation to return; love may survive where trust and intimacy cannot.",
+      "Perhaps the ultimate triumph lies not in being loved again by the one who left, but in emerging from the wreckage without having abandoned oneself. To carry the scars without surrendering one's principles, to acknowledge the love without excusing the wound, and someday, beneath a quieter sky, to stand not as a remnant of another's affection, but as the rightful bearer of one's own name.",
     ],
   },
   kaash: {
@@ -212,8 +218,10 @@ Yoon na hum chupke duniya se kabhi aansu bahaate,
 Dikhaawe se hat kar, hum sach ka muskuraate,
 Kaash tum bhi apne dil mein humein panaah de paate.`,
     reflection: [
-      'For ten lines we are allowed to believe in a person who arrives before the tears do. Then comes “kaash”. Two words in English, “if only”, turn the whole scene into a wish. We have to go back and read the tenderness again, this time feeling its absence.',
-      'Later the speaker takes offence at himself for the small comfort of knowing who will come back to make amends. There is humour in that arrangement, and a loneliness so exact that even a shadow needs more light than the world will give.',
+      "There is a certain loneliness in longing to be understood without having to explain oneself, to have someone recognise the trembling of one's hands, decipher the silence between words, and arrive with tenderness even before the tears do. Yet when those who once held the privilege of knowing our hearts become strangers, we learn to console ourselves, surrendering even the innocent luxury of being upset with someone.",
+      "Beneath this reluctant self-sufficiency lies a heart caught between the desire to belong and the fear of belonging again. Having once sought companionship from its own shadow, only to be deprived of light, it now fears the very warmth it yearns for. For the fear is no longer merely of losing another, but of losing whatever remains of oneself in the pursuit of love.",
+      "And yet, amidst the ruins, affection finds the courage to breathe again. A fleeting glance becomes a garden upon barren land; an imagined embrace promises respite from the weariness of existence. The heart asks for little, perhaps a question about its well-being, a sanctuary where its vulnerabilities need no disguise, and a reason to smile without pretence.",
+      "Perhaps the deepest conflict of a wounded heart is that it continues to dream of the very tenderness it has grown afraid to receive. And somewhere between the remnants of yesterday and the possibilities of tomorrow, it awaits a dawn it scarcely dares to believe in, learning, with trembling steps, to trust the light once more.",
     ],
   },
   musafir: {
@@ -256,9 +264,12 @@ Hai yahi jeevan musaafir,
 Ki manzil teri door nahin, bas pehla kadam uthaana hai,
 Hai yahi jeevan musaafir.`,
     reflection: [
-      'The refrain falls like a footstep. By the fourth stanza its rhythm has become so persuasive that the sudden question can almost trip you. Why is this particular destination yours?',
-      'The traveller who has been told over and over to keep walking is now told to change roads if envy or the crowd chose the way. It takes a different kind of resolve to turn around. The poem asks for both.',
+      "Life is not a journey towards the absence of suffering, but towards the strength to transcend it. The stones that wound the traveller, the thorns that pierce his feet, and the flames that surround his path are not merely impediments; they are the very elements through which perseverance acquires its meaning. Even the lamps that once illuminated his journey may eventually extinguish, for no borrowed light can guide him through every darkness.",
+      "Yet perseverance without introspection is merely motion without purpose. One must question not only the strength of one's resolve, but also the sanctity of one's destination. A pursuit born of envy, conformity, or borrowed convictions, however relentlessly undertaken, may lead one further away from oneself. True endeavour finds its foundation in truth, its direction in conviction, and its fulfilment in conscious purpose.",
+      "The darkness, then, is not necessarily the adversary of light, but the very canvas upon which one's radiance must emerge. The wounds become ornaments of endurance, and adversity, once an obstacle, becomes the bearer of one's triumph.",
+      "Perhaps the essence of life lies in cultivating a fire so resolute that even the ashes aspire to burn again. For the distance between the traveller and his destination is not always measured in the vastness of the road, but sometimes in the courage it takes to lift one's foot and take the first step.",
     ],
+    reflectionClosing: "The path is not merely something one traverses; it is something through which one becomes.",
   },
   roobaroo: {
     roman: `Jis adaa se usne zulfon se be-naqaab kiya apne chehre ko,
@@ -283,9 +294,12 @@ Aaine se mile toh qatra-qatra
 Mohabbat ki chingaariyaan chubhone sa laga,
 Aisa laga jaise kuch hone sa laga.`,
     reflection: [
-      'An eyelid closing is almost too small an event to count as time. Here the eyes try to negotiate even that instant away. A face has finally stepped out of the imagination, and a blink would cost a moment of it.',
-      'By the time the eyes open again, there is a mirror in the beloved’s gaze. The little English line at the end, “Feels like myself”, leaves open the question of who has just been met face to face.',
+      "There are moments when beauty transcends the realm of perception and becomes an experience of the soul. When the face once confined to the corridors of imagination reveals itself before one's eyes, even the divine seems momentarily humbled. Time loses its measure, breaths lose their rhythm, and a fleeting glance becomes an eternity in itself.",
+      "Such is the intoxication of affection that surrender begins to feel like conquest. The heart loses itself, yet discovers a reason to live; the eyes resist even the momentary separation imposed by a blink, and the tears that eventually escape carry not sorrow, but a silent prayer for the beloved's everlasting happiness.",
+      "Beneath this enchantment lies something more profound than admiration. The beloved's gaze becomes the rain that awakens a long-barren heart, allowing forgotten hopes to blossom and delicate dreams to take root again. And when those very eyes become a mirror, one encounters not merely the beauty of another, but the reflection of a self once lost, capable of dreaming, feeling, and loving with an almost forgotten intensity.",
+      "Perhaps the true wonder of such a moment lies not in how effortlessly one loses oneself in another, but in how unexpectedly, through that very surrender, one begins to rediscover oneself.",
     ],
+    reflectionClosing: "For sometimes, in the depths of another's eyes, we find our way back to our own soul.",
   },
   rooh: {
     roman: `Na chaahte hue bhi aaj ek aisa mod aaya hai,
@@ -316,15 +330,21 @@ Mann ke liye ek yaad nayi mil kar hum-tum bana lenge,
 Bas jaam pyaar ka ek ghoont mil kar hum-tum pee lete hain,
 Aao, is ek pal mein zindagi jee lete hain.`,
     reflection: [
-      'The heart comes running as soon as it hears that rent might be collected. There’s something wonderfully petty about this household. The eyes, the heart and the mind have each given someone a place to live, and each has kept a separate account.',
-      'The soul lets them have their way. Look at the payment she asks for, though. A glance, an embrace, a memory. Once the debt is settled, the beloved will occupy even more space than before.',
+      "There is a delightful conflict within a being entirely consumed by affection. The eyes claim their right over the image they so reverently preserve, the heart seeks recompense for the sanctuary it has offered, and the mind demands recognition for the countless thoughts it has devoted. Each, in its own innocence, seeks something in return for having made the beloved an inhabitant of its existence.",
+      "Yet the soul, rising above these tender disputes, reminds them that love loses its sanctity the moment it becomes a transaction. How can one demand a price from someone whose presence has become an inseparable part of one's very being? For the beloved is no longer a guest within these chambers, but the very essence that gives them life.",
+      "And so, the soul transforms these demands into gentle invitations, a fleeting meeting of the eyes, the warmth of an embrace, and the creation of another memory worth carrying through eternity. What was once spoken of as a debt reveals itself to be nothing more than the innocent longing for affection to be reciprocated.",
+      "Perhaps love, in its most beautiful simplicity, seeks neither possession nor repayment, but participation, the willingness of two souls to share a moment so profoundly that the vastness of an entire lifetime seems to dissolve within it.",
     ],
+    reflectionClosing: "For sometimes, a lifetime is not measured in the moments we live, but in the moments in which we truly live.",
   },
   'to-you': {
     reflection: [
-      'The capital letter in “You” leaves room for more than one kind of devotion. The poem never supplies a name. Instead it gives us a way to recognise the person being addressed.',
-      'The grandest words come early, with the divine presence and the glimpse of heaven. The thank-you at the end rests on a much smaller piece of evidence. A smile no longer takes an effort to arrange.',
+      "There are souls whose presence becomes a quiet refuge from the indifference of the world. When rejection renders existence cold and solitude begins to weigh upon the heart, their affection becomes a source of warmth, a reminder that even amidst the darkness, there remains something worth smiling for.",
+      "Such companionship transcends the limitations of physical presence. Even in their absence, memories become little reservoirs of light, illuminating the corners of a life that sorrow has left colourless. Often unknowingly, they restore what the world has gradually taken away, the innocence of happiness, the tranquillity of belonging, and the courage to feel again.",
+      "Beneath this expression of gratitude lies a tender prayer: that time may be kind to this bond, that distances may never diminish its warmth, and that the soul which has brought such relief may forever remain a part of one's journey.",
+      "Perhaps the most beautiful measure of someone's significance is not how often they make us smile, but how, in their presence, smiling ceases to be an act of pretence.",
     ],
+    reflectionClosing: "For some souls do not merely bring happiness into our lives; they make happiness feel like our own again.",
   },
 };
 
@@ -348,5 +368,5 @@ export function poemReading(poem) {
   if (poem.lang === 'hi' && reading?.roman) {
     editions.push({ id: 'roman', label: 'Roman', lang: 'hi-Latn', stanzas: romanStanzas(poem, reading.roman) });
   }
-  return { editions, reflection: reading?.reflection ?? [] };
+  return { editions, reflection: reading?.reflection ?? [], reflectionClosing: reading?.reflectionClosing };
 }

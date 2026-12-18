@@ -132,4 +132,4 @@ Earlier verification sections above record historical versions. The current Libr
 
 ## Roman transliterations and poem reflections
 
-The eight Roman transliterations in `src/data/poem-readings.mjs` follow the Hindi poems in `src/data/poems.mjs`, stanza by stanza. The transliterations favour pronunciation. Each original English ending comes directly from the source poem. The ten Beneath the Words notes are readings of the texts. Akshat’s original poems and PDF files are unchanged.
+The eight Roman transliterations in `src/data/poem-readings.mjs` follow the Hindi poems in `src/data/poems.mjs`, stanza by stanza. The transliterations favour pronunciation. Each original English ending comes directly from the source poem. Akshat wrote all ten Beneath the Words reflections. Akshat’s original poems and PDF files are unchanged.

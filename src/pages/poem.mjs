@@ -42,7 +42,7 @@ function poemEditions(editions) {
 
 export default function poemPage(poem) {
   const next = poems[(poems.indexOf(poem) + 1) % poems.length];
-  const { editions, reflection } = poemReading(poem);
+  const { editions, reflection, reflectionClosing } = poemReading(poem);
   return `<div class="poem-wrap wrap" data-reader>
     ${readingTools()}
     <article class="poem-reading" aria-labelledby="poem-title">
@@ -56,6 +56,7 @@ export default function poemPage(poem) {
       ${reflection.length ? `<section class="poem-reflection" id="beneath-the-words" aria-labelledby="reading-title">
         <h2 id="reading-title">Beneath <em>the Words</em></h2>
         ${reflection.map(text => `<p>${esc(text)}</p>`).join('')}
+        ${reflectionClosing ? `<p><em>${esc(reflectionClosing)}</em></p>` : ''}
       </section>` : ''}
       <footer class="poem-colophon"><a class="text-link" href="${esc(poem.pdf)}" download="${esc(poem.title)} — Akshat Bawa.pdf">Download original PDF <span aria-hidden="true">↓</span></a></footer>
     </article>

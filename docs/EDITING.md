@@ -46,7 +46,7 @@ Copy the original PDF into `public/assets/poetry/`, matching its `pdf` URL. Rebu
 
 ### Versions and Beneath the Words
 
-Open `src/data/poem-readings.mjs` and use the same slug as in `poems.mjs`. Give each poem a `reflection` array with one paragraph per entry. For Hindi poems, add the `roman` transliteration. Match the original line breaks and separate stanzas with a blank line. Omit stanzas marked `lang: 'en'` from the transliteration. The build reuses those stanzas verbatim and checks the Hindi and Roman line counts.
+Open `src/data/poem-readings.mjs` and use the same slug as in `poems.mjs`. Give each poem a `reflection` array with one paragraph per entry. For a separate italic closing line, put its text in `reflectionClosing` without asterisks. For Hindi poems, add the `roman` transliteration. Match the original line breaks and separate stanzas with a blank line. Omit stanzas marked `lang: 'en'` from the transliteration. The build reuses those stanzas verbatim and checks the Hindi and Roman line counts.
 
 Original and Roman work without JavaScript. Reading Mode is available on individual poems. The browser saves only text size and spacing for the reader. Press Escape or select Exit to return to the usual layout. The controls live in `src/pages/poem.mjs`, `src/scripts/reader.js` and `src/styles/poetry.css`.
 
