@@ -1,5 +1,9 @@
 /* Longer project stories, teaching materials, and a bounded writing collection. */
 .header-inner .main-nav a { display: inline-flex; }
+.index-button > span:first-child { min-width: 2.8em; }
+.index-dialog { scrollbar-gutter: stable; }
+.index-dialog .menu-icon i:first-child { transform: translateY(3px) rotate(45deg); }
+.index-dialog .menu-icon i:last-child { width: 20px; transform: translateY(-3px) rotate(-45deg); }
 .detail-back { margin-top: 32px; color: var(--muted); }
 .detail-heading { padding-block: 54px 36px; }
 .detail-heading > .eyebrow { margin-bottom: 22px; }

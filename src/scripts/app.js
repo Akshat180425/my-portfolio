@@ -1,11 +1,11 @@
 (() => {
   const dialog = document.querySelector('#site-index');
-  const openIndex = document.querySelector('.index-button');
+  const openIndex = document.querySelector('[aria-controls="site-index"]');
   openIndex?.addEventListener('click', () => {
     dialog.showModal();
     document.documentElement.classList.add('index-open');
   });
-  dialog?.querySelector('.close-index')?.addEventListener('click', () => dialog.close());
+  dialog?.querySelector('.index-button')?.addEventListener('click', () => dialog.close());
   dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog?.addEventListener('close', () => document.documentElement.classList.remove('index-open'));
 
