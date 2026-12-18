@@ -52,7 +52,7 @@ The hands that will travel the length of your soft hair,
 may those hands be worthy of you.
 But I would like, just once, to see those hands.
 I’ll search the palms for where the two lines meet.
-Because of her, my dignity lies buried now.
+Because of which, my dignity lies buried now.
 I’ll see where that bud comes into bloom.
 All this way through the world I’ve taken a lie for truth.
 I’ll keep up the pretence a little longer. May your peace be undisturbed.
