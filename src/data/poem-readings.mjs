@@ -2,10 +2,6 @@
 // Blank lines divide stanzas. Each line corresponds to a line of the Hindi text.
 const readings = {
   hijr: {
-    lineMeanings: {
-      'जिस के कारण मेरा पिंदार इमरोज़ ज़िंदा नहीं,': 'It was for her that my pride died today.',
-      'जानूंगा वो कली जा कर खिलती कहाँ है।': 'I want to know where that bud will bloom.',
-    },
     roman: `Main khud chala jaaunga, tera sukoon barkaraar rahe,
 Chura loonga ye aankhein, tera sukoon barkaraar rahe.
 Jo harf dil se zabaan tak aa na paaye kabhi,
@@ -56,8 +52,8 @@ The hands that will travel the length of your soft hair,
 may those hands be worthy of you.
 But I would like, just once, to see those hands.
 I’ll search the palms for where the two lines meet.
-The bud for which my pride died today,
-I want to know where it will bloom.
+Because of her, my dignity lies buried now.
+I’ll see where that bud comes into bloom.
 All this way through the world I’ve taken a lie for truth.
 I’ll keep up the pretence a little longer. May your peace be undisturbed.
 I’ll go of my own accord. May your peace be undisturbed.
