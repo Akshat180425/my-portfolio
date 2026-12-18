@@ -9,8 +9,6 @@ export const profile = {
   university: 'Indian Institute of Technology, Ropar',
   degree: 'B.Tech. in Mathematics and Computing',
   years: '2023–2027',
-  updated: 'October 2026',
-  seeking: ['Data analysis', 'Quantitative analysis', 'AI engineering', 'Software development'],
   // Place your chosen public résumé in public/assets/, then set its /assets/ URL.
   resume: '/assets/Resume.pdf',
 };
@@ -250,15 +248,13 @@ export const allTimeFavourites = [
 export const notes = [];
 
 export const personal = {
-  about: 'Mathematics, coding, and researching are where I spend much of my time. Music, philosophy, and literature are other ways I connect with the world. This is a place for all of those interests to meet.',
-  currentReading: 'The Brothers Karamazov',
-  currentListening: 'DAMN.',
+  about: 'In my first lecture as a teaching assistant, I asked a question I like. Given a set of points, which two are closest? It’s easy to draw a handful of dots and point to a pair. The interesting part is explaining how you knew where to look.',
+  currentListening: { title: 'DAMN.', artist: 'Kendrick Lamar' },
   playlistUrl: 'https://open.spotify.com/playlist/1UistN5vmQ7dtyVOB7Xh4Q?si=bab2c23a5d754bf8',
 };
 
 // Keep reference collections alphabetical and experience newest first.
 // New entries are ordered consistently wherever they appear.
-profile.seeking.sort(compareText);
 projects.sort(compareBy('name'));
 // Reverse chronology: latest end date first; start date breaks ties.
 const newestFirst = (a, b) => b.endDate.localeCompare(a.endDate) || b.startDate.localeCompare(a.startDate);

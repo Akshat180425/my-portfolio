@@ -53,8 +53,8 @@ for (const poem of poems) {
     throw new Error(`Poem slugs must be unique and use lowercase words joined with hyphens: ${poem.slug}`);
   }
   documents.push([`marginalia/${poem.slug}/index.html`, shell('marginalia', poemPage(poem), {
-    title: `${poem.title} — A poem by Akshat Bawa`,
-    description: `${poem.title}, an original poem in ${poem.language} by Akshat Bawa. Read it in Marginalia.`,
+    reader: true, title: `${poem.title} — A poem by Akshat Bawa`,
+    description: `${poem.title}, an original poem in ${poem.language} by Akshat Bawa. ${poem.lang === 'hi' ? 'Read in Devanagari, Roman Hindi or English.' : 'Explore the poem and its reflection in Marginalia.'}`,
     path: poemPath(poem),
   })]);
 }

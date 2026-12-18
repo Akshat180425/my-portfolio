@@ -1,7 +1,7 @@
 import { influenceReflections, reflectionSearchText } from '../data/reflections.mjs';
 import { reflectionPanel } from '../components/reflection.mjs';
 import { authorShelf } from '../components/reading-shelf.mjs';
-import { readingShelf, shelfSearchText } from '../data/reading-shelf.mjs';
+import { authorAnchor, readingShelf, shelfSearchText } from '../data/reading-shelf.mjs';
 import { fragments } from '../data/fragments.mjs';
 import { fragmentCard } from '../components/writing.mjs';
 import { library, libraryNotes } from '../data/content.mjs';
@@ -10,7 +10,7 @@ import { pageHead, esc, external, link } from '../components/ui.mjs';
 function libraryEntry(name,j) {
  const note=libraryNotes[name] || {type:'note',text:'A personal note to come.'};
  const searchText=[name,note.text,note.attribution||'',reflectionSearchText(influenceReflections[name]),shelfSearchText(readingShelf[name])].join(' ').toLowerCase();
- return `<li data-name="${esc(name.toLowerCase())}" data-search="${esc(searchText)}"><details class="influence-details"><summary><span class="influence-number">${String(j+1).padStart(2,'0')}</span><span>${esc(name)}</span><span class="influence-plus" aria-hidden="true">+</span></summary><div class="influence-note">${authorShelf(name)}<p class="eyebrow">What stayed with me</p>${note.type==='quote'?`<blockquote>“${esc(note.text)}”</blockquote><cite>${external(note.source,esc(note.attribution),'note-source')}</cite>`:`<p class="note-kind">${note.type==='question'?'A question to sit with':'A personal note'}</p><p class="reflection-text">${esc(note.text)}</p>${note.type==='question'?'<p class="reflection-caption">An open reflection prompt.</p>':''}`}${reflectionPanel(influenceReflections[name])}</div></details></li>`;
+ return `<li data-name="${esc(name.toLowerCase())}" data-search="${esc(searchText)}"><details class="influence-details" id="${authorAnchor(name)}"><summary><span class="influence-number">${String(j+1).padStart(2,'0')}</span><span>${esc(name)}</span><span class="influence-plus" aria-hidden="true">+</span></summary><div class="influence-note">${authorShelf(name)}<p class="eyebrow">What stayed with me</p>${note.type==='quote'?`<blockquote>“${esc(note.text)}”</blockquote><cite>${external(note.source,esc(note.attribution),'note-source')}</cite>`:`<p class="note-kind">${note.type==='question'?'A question to sit with':'A personal note'}</p><p class="reflection-text">${esc(note.text)}</p>${note.type==='question'?'<p class="reflection-caption">An open reflection prompt.</p>':''}`}${reflectionPanel(influenceReflections[name])}</div></details></li>`;
 }
 
 export default function libraryPage() {

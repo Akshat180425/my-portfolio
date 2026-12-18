@@ -1,4 +1,5 @@
 import { fragmentReflections, reflectionSearchText } from '../data/reflections.mjs';
+import { poemReading } from '../data/poem-readings.mjs';
 import { poems } from '../data/poems.mjs';
 import { fragments, collectionSize, collectionPath } from '../data/fragments.mjs';
 import { esc } from '../components/ui.mjs';
@@ -6,7 +7,10 @@ import { poemCard, fragmentCard, pagination } from '../components/writing.mjs';
 import { compareText } from '../utils/sort.mjs';
 
 export const collections = {
-  poems: { title: 'Poems', subtitle: 'A little of what<br><em>words can hold.</em>', description: 'Original poems in English and Hindi. Read them here, or keep their original PDFs.', entries: poems, render: poemCard, category: p => p.language, search: p => `${p.title} ${p.stanzas.map(s => s.lines.join(' ')).join(' ')}`, filterLabel: 'language' },
+  poems: { title: 'Poems', subtitle: 'A little of what<br><em>words can hold.</em>', description: 'Poems in English and Hindi. Each Hindi poem also has a Roman transliteration and an English interpretation.', entries: poems, render: poemCard, category: p => p.language, search: p => {
+    const { editions, reflection } = poemReading(p);
+    return [p.title, ...editions.flatMap(e => e.stanzas.flatMap(s => s.lines)), ...reflection].join(' ');
+  }, filterLabel: 'language' },
   fragments: { title: 'Lines that linger', subtitle: 'Some thoughts arrive<br><em>a few lines at a time.</em>', description: 'On love, becoming, and the quiet work of self-respect. Short pieces from my own margins.', entries: fragments, render: fragmentCard, category: f => f.category, search: f => `${f.text} ${reflectionSearchText(fragmentReflections[f.slug])}`, filterLabel: 'theme' },
 };
 

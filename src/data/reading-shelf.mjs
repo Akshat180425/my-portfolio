@@ -52,6 +52,9 @@ for (const shelf of Object.values(readingShelf)) {
   for (const group of ['read', 'current', 'horizon']) shelf[group]?.sort(compareText);
 }
 
+export const authorAnchor = name => name.toLowerCase().normalize('NFKD').replaceAll('ø', 'o')
+  .replace(/\p{Mark}/gu, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 export const shelfSearchText = shelf => shelf
   ? [shelf.collection || '', ...(shelf.read || []), ...(shelf.current || []), ...(shelf.horizon || [])].join(' ')
   : '';

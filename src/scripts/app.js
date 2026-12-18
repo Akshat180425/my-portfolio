@@ -9,6 +9,15 @@
   dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog?.addEventListener('close', () => document.documentElement.classList.remove('index-open'));
 
+  function openLibraryEntry() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches('details.influence-details')) target.open = true;
+  }
+  if (document.querySelector('#library-results')) {
+    openLibraryEntry();
+    window.addEventListener('hashchange', openLibraryEntry);
+  }
+
   const filters = [...document.querySelectorAll('[data-filter]')];
   const search = document.querySelector('#library-search');
   let currentFilter = 'All';

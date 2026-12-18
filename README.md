@@ -2,11 +2,11 @@
 
 *A mind for logic. A life of wonder.*
 
-Welcome to my portfolio: a place for the things I build, the work I do, and the books, music, and questions that keep me company.
+This is where I keep the things I build and the books, music, and questions that keep me company.
 
 **[Visit the portfolio →](https://akshat180425.github.io/my-portfolio/)**
 
-I'm a final-year Mathematics and Computing undergraduate at **IIT Ropar**, Class of 2027. I'm looking for full-time opportunities in **AI engineering, data analysis, quantitative analysis, and software development**.
+I'm a final-year Mathematics and Computing undergraduate at **IIT Ropar**, Class of 2027. I build software, write poetry in Hindi and English, and keep a shelf of the books and questions I return to.
 
 ## Explore
 
@@ -17,8 +17,8 @@ I'm a final-year Mathematics and Computing undergraduate at **IIT Ropar**, Class
 | [Experience](https://akshat180425.github.io/my-portfolio/experience/) | Professional experience, teaching materials, and my contribution to Unilic. |
 | [Library](https://akshat180425.github.io/my-portfolio/library/) | Writers, philosophers, books read and on the horizon, and passages that stay. |
 | [Listening Room](https://akshat180425.github.io/my-portfolio/listening-room/) | Favourite artists, songs, and a playlist. |
-| [Marginalia](https://akshat180425.github.io/my-portfolio/marginalia/) | Original English and Hindi poems, and **Lines that linger**: short pieces on love, becoming, and self-respect. |
-| [Now](https://akshat180425.github.io/my-portfolio/now/) | The present chapter: what I'm focused on. |
+| [Marginalia](https://akshat180425.github.io/my-portfolio/marginalia/) | Poems in English and Hindi, Roman transliterations, English interpretations, and short pieces in **Lines that linger**. |
+| [Now](https://akshat180425.github.io/my-portfolio/now/) | What I’m working on, reading, and thinking about. |
 | [Projects](https://akshat180425.github.io/my-portfolio/projects/) | Detailed project studies, technical choices, and engineering challenges. |
 | [Resume](https://akshat180425.github.io/my-portfolio/assets/Resume.pdf) | My public résumé, as a PDF. |
 
@@ -36,7 +36,7 @@ My [AWaDH teaching page](https://akshat180425.github.io/my-portfolio/experience/
 
 ## About the website
 
-The design takes its cues from an evening listening room: warm charcoal, cream, brass, book spines, and a record on the turntable. Gentle movement and serif typography leave space for both the professional and personal parts of the site.
+The design takes its cues from an evening listening room: warm charcoal, cream, brass, book spines, and a record on the turntable. Generous spacing and serif typography leave space for both the professional and personal parts of the site.
 
 Built with HTML, CSS, and JavaScript, using a small Node.js generator. Pages are generated as static HTML, fonts are bundled locally, and GitHub Actions publishes the site to GitHub Pages. There are no third-party runtime dependencies.
 
@@ -54,7 +54,7 @@ For more detail, see the [development guide](docs/DEVELOPMENT.md), [editing guid
 
 ## Say hello
 
-For opportunities, ideas, or a shared interest: [email me](https://mail.google.com/mail/?view=cm&fs=1&to=akshatbawa130806%40gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/akshat180425/).
+Have a book recommendation, a question or an idea for a project? [Email me](https://mail.google.com/mail/?view=cm&fs=1&to=akshatbawa130806%40gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/akshat180425/).
 
 ---
 

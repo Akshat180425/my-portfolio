@@ -129,3 +129,6 @@ The five published A Song of Ice and Fire novels were checked against [George R.
 Shiv Kumar Batalvi was removed at Akshat’s request, including the decorative book spine. Dante replaces that spine; the enlarged Mythologies book remains last. “Within the work” was removed for Buddha, Dante, Marcus Aurelius, Oscar Wilde, and Søren Kierkegaard, whose selected lines can stand on their own. The other twelve entries retain context where the scene, image, or argument assists interpretation. Dante’s, Wilde’s, and Kierkegaard’s personal readings were adjusted to stand without the removed context. The selected quotations and original reflection questions are unchanged.
 
 Earlier verification sections above record historical versions. The current Library has 17 personalities, and Lines that linger has 20 pieces after the three removals requested on 21 October.
+## Poems in three versions — 18 December 2026
+
+The eight Roman transliterations and English interpretations in `src/data/poem-readings.mjs` follow the Hindi poems in `src/data/poems.mjs`, stanza by stanza. The transliterations favour pronunciation. The English versions follow the images and refrains, allowing for changes in idiom. Each original English ending comes directly from the source poem. The ten Beneath the Words notes are readings of the texts. Akshat’s original poems and PDF files are unchanged.

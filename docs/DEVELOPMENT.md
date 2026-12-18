@@ -28,6 +28,9 @@ Portfolio/
 │   ├── config/site.mjs         Site URL and navigation
 │   ├── data/content.mjs        Profile, projects, experience, books, songs
 │   ├── data/poems.mjs          Original poems, stanzas, languages, PDF links
+│   ├── data/poem-readings.mjs  Roman and English versions and reflections
+│   ├── data/reading-shelf.mjs  Reading lists and links to authors
+│   ├── data/present.mjs        Current book, Now date and Of Late links
 │   ├── data/fragments.mjs      Original short writing and collection paths
 │   ├── data/reflections.mjs    Reviewable interpretations and poem selections
 │   ├── data/library-contexts.mjs Work context and sources for Library entries
@@ -36,7 +39,7 @@ Portfolio/
 │   ├── pages/                 One template per page, plus the 404 page
 │   ├── styles/                Stylesheets and font declarations
 │   ├── utils/                 Shared alphabetical sorting
-│   └── scripts/               General interactions and collection browsing
+│   └── scripts/               Navigation, collection browsing and Reading Mode
 ├── public/                    Files copied directly into the built site
 │   ├── favicon.svg
 │   └── assets/
@@ -87,13 +90,13 @@ Project screenshots, provenance, test results, and reproduction commands live in
 
 Begin with `src/data/content.mjs` for personal content. Each page's layout is in `src/pages/`; shared components, styles, and browser behaviour have their own folders. See [the editing guide](EDITING.md).
 
-Main pages: Home, About, Experience, Projects, Library, Listening Room, Marginalia, Now, and Contact. Convo, Ledgerly, and TradeScope have individual studies under `/projects/`. AWaDH and Evizen AI have pages under `/experience/`. Primary navigation consistently offers Projects, Experience, Marginalia, and Resume; the Index provides the other chapters.
+Main pages: Home, About, Experience, Projects, Library, Listening Room, Marginalia, Now, and Contact. Convo, Ledgerly, and TradeScope have individual studies under `/projects/`. AWaDH and Evizen AI have pages under `/experience/`. Primary navigation offers Projects, Experience and Marginalia. The Index includes all nine chapters and Resume.
 
-Marginalia contains ten poems: **Aaj Aur Kal**, **Ek Dafaa**, **Hijr**, **Kaash**, **Karan**, **Lost**, **Musafir**, **Roobaroo**, **Rooh**, and **To You**. Each has a reading page and an original PDF download. **Lines that linger** contains 23 original short pieces. Both collections are searchable, filterable, and paginated, with six entries visible per page. Poems are alphabetical; short pieces have a saved shuffled order and no individual titles. Static pagination works without JavaScript. The Hindi poems retain their original English closing passages where present. Add poems in `src/data/poems.mjs` and short writing in `src/data/fragments.mjs`; the build generates the required pages and sitemap entries automatically.
+Marginalia contains ten poems: **Aaj Aur Kal**, **Ek Dafaa**, **Hijr**, **Kaash**, **Karan**, **Lost**, **Musafir**, **Roobaroo**, **Rooh**, and **To You**. Each has a reading page and an original PDF download. **Lines that linger** contains 20 original short pieces. Both collections are searchable, filterable, and paginated, with six entries visible per page. Poems are alphabetical; short pieces have a saved shuffled order and no individual titles. Static pagination works without JavaScript. Each poem has a Beneath the Words reflection and a Reading Mode with local text size and spacing preferences. The eight Hindi poems offer Roman transliterations and English interpretations. Original English closing passages are reused in every version. Add poems in `src/data/poems.mjs` and short writing in `src/data/fragments.mjs`; the build generates the required pages and sitemap entries automatically.
 
 The current build generates 30 content pages, three legacy pagination aliases, and a 404 page. Canonical URLs and the sitemap include the detail and collection routes. The original ten poem URLs remain unchanged.
 
-All 18 Library personalities and 23 original short pieces have “In conversation with the words” disclosures, rendered by `src/components/reflection.mjs`. Library disclosures have “Within the work” context with source links, followed by “My reading”. Editorial status is not displayed to visitors. Reflections and work context participate in search; optional poem passages read directly from the original poem data. Marginalia's featured line is selected once per visit by `app.js`, with a manual “Another line” control and a static no-JavaScript fallback.
+All 17 Library personalities and 20 original short pieces have “In conversation with the words” disclosures, rendered by `src/components/reflection.mjs`. Library disclosures include “Within the work” and source links where context helps, followed by “My reading”. Editorial status is not displayed to visitors. Reflections and work context participate in search; optional poem passages read directly from the original poem data. Marginalia's featured line is selected once per visit by `app.js`, with a manual “Another line” control and a static no-JavaScript fallback.
 
 The Listening Room has eight artists, including Radiohead, with 26 artist favourites. “Songs I come back to” is a separate, permanent selection of five all-time favourites. Akshat’s Spotify playlist is linked below.
 

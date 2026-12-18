@@ -5,10 +5,11 @@
 - Short writing: edit `src/data/fragments.mjs`. Each entry contains a stable slug, theme, and original text. These appear untitled in **Lines that linger**. The saved order is shuffled rather than alphabetical; preserve the author's exact wording when rearranging entries.
 - Reflections: edit `src/data/reflections.mjs`. Each Library personality and original short piece has an expandable “In conversation with the words” panel. See the review instructions below.
 - Literary context: edit `src/data/library-contexts.mjs`. Add “Within the work” only when the scene, image, or argument helps explain the selected passage. Entries without context go straight to the personal interpretation; attribution links stay beneath quotations.
-- Reading shelf: edit `src/data/reading-shelf.mjs`. Literary authors have `read` and `horizon` title lists, displayed as “Read” and “On the horizon”. Only Dostoevsky currently has a `current` list. Empty groups are omitted; titles are sorted alphabetically, except George R. R. Martin’s *A Song of Ice and Fire* books, which stay in publication order. All titles are included in Library search. Keep the current book in sync with `personal.currentReading` on Now.
+- Reading shelf: edit `src/data/reading-shelf.mjs`. Literary authors have `read` and `horizon` title lists, displayed as “Read” and “On the horizon”. Only Dostoevsky currently has a `current` list. Empty groups are omitted; titles are sorted alphabetically, except George R. R. Martin’s *A Song of Ice and Fire* books, which stay in publication order. All titles are included in Library search. Keep one title in one author’s `current` list. Home and Now both use that title and the author’s name. When you change books, move the old one to `read` and move the next one from `horizon` to `current`.
 - Project studies: edit `src/data/case-studies.mjs`. The three pages share `src/pages/project.mjs`, with separate introductions, product journeys, architecture, engineering challenges, next questions, and pinned source references.
 - Teaching and internship: edit `src/pages/teaching.mjs` and `src/pages/internship.mjs`. The original lecture files live under `public/assets/teaching/`.
-- Current reading and listening: update `personal.currentReading` and `personal.currentListening`.
+- Edit the text, featured question and short piece for Now in `src/pages/now.mjs`. Change the `title` and `artist` of `personal.currentListening` in `src/data/content.mjs` and set `updated` in `src/data/present.mjs` to the date of your revision.
+- For **Of Late**, keep four dated links in `additions` in `src/data/present.mjs`. Use YYYY-MM-DD and a path beginning with `/`. The homepage shows the newest four, keeping your order for ties. Replace older entries as you go.
 - Playlist: update `personal.playlistUrl`. It becomes a link on the Listening Room page.
 - Personal introduction: update `personal.about`.
 - Library: edit `libraryNotes`, using the exact entry name as its key. Use `{ type: 'quote', text, attribution, source }` for a sourced quotation, `{ type: 'question', text }` for a reflection question, or `{ type: 'note', text }` for your own prose. Every entry opens under “What stayed with me”; search includes these notes.
@@ -43,11 +44,17 @@ Each `lines` item represents an intentional verse line. Stanzas remain separate;
 
 Copy the original PDF into `public/assets/poetry/`, matching its `pdf` URL. Rebuild; the reading page, collection entry, language filter and sitemap entry are generated automatically. Poem URLs follow `/marginalia/poem-title/`. No manual navigation change is needed.
 
+### Versions and Beneath the Words
+
+Open `src/data/poem-readings.mjs` and use the same slug as in `poems.mjs`. Give each poem a `reflection` array with one paragraph per entry. For Hindi poems also provide `roman` and `english` text. Match the original lines and separate stanzas with a blank line. Skip stanzas marked `lang: 'en'` in both versions. The build reuses them verbatim and checks that each Hindi stanza has the same number of lines in all three versions.
+
+Original, Roman and English work without JavaScript. Reading Mode is available on individual poems. The browser saves only text size and spacing for the reader. Press Escape or select Exit to return to the usual layout. The controls live in `src/pages/poem.mjs`, `src/scripts/reader.js` and `src/styles/poetry.css`.
+
 ## Browsing a growing collection
 
 Marginalia's landing page features Hijr, Lost, and one randomly selected short piece per visit. “Another line” lets readers choose again; nothing changes on a timer. Session storage avoids an immediate repeat, and a static fallback remains readable without JavaScript. The full collections are `/marginalia/poems/` and `/marginalia/fragments/`. They generate six entries per page, with further routes such as `/marginalia/poems/page/2/`. All entries remain reachable through ordinary links without JavaScript.
 
-Search and theme/language filters search the entire collection, including poem body text and short-piece reflection paragraphs. A reflection matching the query opens automatically. They update the URL, preserve filtered pagination on reload, and support browser Back/Forward. `collectionSize` in `fragments.mjs` controls page size; the browser reads it from the generated markup. `fragmentPath()` calculates links to a piece's current page in the saved shuffled order. Keep slugs stable when rearranging pieces. Poem titles remain alphabetical. Old pagination links are preserved by aliases in the build script.
+Search and theme/language filters search the entire collection, including all poem versions, Beneath the Words and short-piece reflection paragraphs. A reflection matching the query opens automatically. They update the URL, preserve filtered pagination on reload, and support browser Back/Forward. `collectionSize` in `fragments.mjs` controls page size; the browser reads it from the generated markup. `fragmentPath()` calculates links to a piece's current page in the saved shuffled order. Keep slugs stable when rearranging pieces. Poem titles remain alphabetical. Old pagination links are preserved by aliases in the build script.
 
 The Library selects four fragments by slug in `src/pages/library.mjs`: `choose-your-fire`, `love-and-the-right-decision`, `beyond-the-darkness`, and `two-kinds-of-waiting`. They are clearly attributed to Akshat and remain separate from the authors and philosophers. Change those selected slugs to feature different pieces. The cards share the source text and reflection rather than duplicating them.
 
@@ -57,7 +64,7 @@ Use Unicode Devanagari for Hindi text. AnmolHindi stores letters using legacy ch
 
 ## Reviewing interpretations
 
-`influenceReflections` uses the exact personality name as its key; `fragmentReflections` uses the original piece's stable slug. The 41 interpretations offer possible readings of the passages. Editorial status is kept in the source data and is not displayed on the website.
+`influenceReflections` uses the exact personality name as its key; `fragmentReflections` uses the original piece's stable slug. The interpretations offer possible readings of the passages. Editorial status is kept in the source data and is not displayed on the website.
 
 Revise each entry's `paragraphs` in your own voice. The `status` field is optional editorial metadata and does not affect the public presentation. The renderer is `src/components/reflection.mjs`, using native disclosure controls that also work without JavaScript.
 
@@ -77,7 +84,7 @@ Each page has its own template in `src/pages/`. Shared navigation, footer, and p
 
 Edit `src/styles/style.css` for the original colours, spacing, responsive layouts, and motion. Marginalia and poem styles live in `src/styles/poetry.css`, which also declares the Hindi font and loads only on these pages. New detail pages, writing collections, and the mobile navigation row use `src/styles/chapters.css`. Edit `src/styles/fonts.css` for shared font declarations. General browser interactions live in `src/scripts/app.js`.
 
-Every page's primary menu contains Projects, Experience, Marginalia, and Resume. The Resume destination uses `profile.resume`; the Index keeps the other main pages discoverable.
+The primary menu contains Projects, Experience and Marginalia. The Index includes all main pages and the Resume PDF linked through `profile.resume`.
 
 Use `src/config/site.mjs` for the navigation list and canonical site URL. GitHub Pages deploys from `.github/workflows/deploy-pages.yml`; its `SITE_ORIGIN` and `SITE_BASE_PATH` environment variables select the public domain and project path. Templates and content should continue using root-relative local links; the build adds the deployment prefix automatically. If the domain changes later, update the config and workflow, then rebuild.
 

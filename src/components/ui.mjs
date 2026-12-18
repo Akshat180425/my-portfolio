@@ -11,5 +11,4 @@ export const tags = list => `<ul class="tags">${[...list].sort(compareText).map(
 export const eyebrow = text => `<p class="eyebrow">${text}</p>`;
 export const pageHead = (no, label, title, desc) => `<header class="page-head wrap">${eyebrow(`${no} / ${label}`)}<h1>${title}</h1><p class="page-intro">${desc}</p></header>`;
 export const sectionHead = (kicker,title,href,label) => `<div class="section-head"><div>${eyebrow(kicker)}<h2>${title}</h2></div>${href?link(href,label):''}</div>`;
-export const availability = `<span class="availability"><span class="status-dot" aria-hidden="true"></span> Open to full-time opportunities</span>`;
 export const quote = `<figure class="literary-quote"><span class="quote-mark" aria-hidden="true">“</span><blockquote>We know what we are but<br>know not what we may be.</blockquote><figcaption>William Shakespeare · <a href="https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/5/" target="_blank" rel="noopener noreferrer">Hamlet, Act IV, Scene V <span class="sr-only">(opens in a new tab)</span></a></figcaption></figure>`;
