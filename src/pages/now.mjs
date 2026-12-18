@@ -1,11 +1,9 @@
 import { personal, libraryNotes } from '../data/content.mjs';
 import { authorAnchor } from '../data/reading-shelf.mjs';
 import { currentBook, updated, displayDate } from '../data/present.mjs';
-import { fragments, fragmentPath } from '../data/fragments.mjs';
 import { pageHead, esc, link, eyebrow } from '../components/ui.mjs';
 
 export default function nowPage() {
-  const line = fragments.find(piece => piece.slug === 'familiar-roads');
   return `${pageHead('08','Now','The present<br><em>chapter.</em>','A few things occupying my days, and a question I keep coming back to.')}
   <div class="now-dateline wrap"><span class="status-dot" aria-hidden="true"></span><p>Last updated <time datetime="${updated}">${displayDate(updated, false)}</time></p><span>IIT Ropar, India</span></div>
   <section class="now-body wrap">
@@ -32,7 +30,7 @@ export default function nowPage() {
       <span class="eyebrow">Between the work</span>
       ${currentBook ? `<div><h3>Between the pages</h3><p><em>${esc(currentBook.title)}</em><br>${esc(currentBook.author)}</p>${link('/library/#' + authorAnchor(currentBook.author), 'On my shelf')}</div>` : ''}
       <div><h3>On repeat</h3><p><em>${esc(personal.currentListening.title)}</em><br>${esc(personal.currentListening.artist)}</p>${link('/listening-room/', 'Enter the Listening Room')}</div>
-      <div class="now-line"><h3>A line that stayed with me</h3><blockquote>“${esc(line.text)}”</blockquote>${link(fragmentPath(line), 'From my margins')}</div>
+      <div class="now-line"><h3>A line that stayed with me</h3><blockquote>“The day you teach the child the name of the bird, the child will never see the bird again.”</blockquote></div>
     </aside>
   </section>`;
 }
