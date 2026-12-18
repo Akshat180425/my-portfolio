@@ -70,10 +70,6 @@ I’ll make a home of separation. May your peace be undisturbed.`,
     ],
   },
   'aaj-aur-kal': {
-    lineMeanings: {
-      'और वक़्त के इस खेल में वक़्त से न हारा हो,': 'In this game, has anything withstood time?',
-      'ऐसा हमारे दिल का कोई तार न रहा।।': 'Not a single string of my heart.',
-    },
     roman: `Aaj ki mulaaqaaton aur kal ki yaadon mein,
 Ye aaj-kal ka waqt kuch is tarah beeta hai,
 Ki waqt ke baare mein mein socha toh waqt ka ikhtiyaar na raha,
@@ -124,8 +120,8 @@ Hum aaj ke aansu chhupa nahin sakte, aur kal ka pyaar aapko jata nahin sakte.`,
     english: `Between today’s meetings and the memories of tomorrow,
 this is how the time has passed of late.
 By the time I thought of time, it was out of my hands.
-In this game of time there isn’t a string in my heart
-that time hasn’t played and beaten.
+And in this game of time, time has won—
+even the last string of my heart has yielded.
 
 In the moments that have gone I found
 someone of my own, someone dear, and that sweet shade.
