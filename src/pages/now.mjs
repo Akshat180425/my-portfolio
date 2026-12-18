@@ -17,9 +17,9 @@ export default function nowPage() {
         <p>In <em>Hijr</em>, the same wish comes back again and again. What happens to the sound of that wish when the words change?</p>
         ${link('/marginalia/hijr/', 'Read Hijr')}
       </article>
-      <article>${eyebrow('03 / What I’m learning')}<h2>How to explain a shortcut.</h2>
-        <p>In my first lecture I taught a way to find the closest pair of points. I keep coming back to the step where we stop comparing every pair. How do you show someone, with a picture, that the comparisons you skipped couldn’t have changed the answer?</p>
-        ${link('/experience/awadh/#the-idea', 'See the geometry')}
+      <article>${eyebrow('03 / What I’m learning')}<h2>Wheat, six months from now.</h2>
+        <p>I’m studying finance, with a particular interest in futures and international markets. Imagine a miller in Cairo buying wheat for delivery in six months. How much difference could a forecast of rain in Kansas make to the price they’re willing to pay today?</p>
+        ${link('/projects/tradescope/', 'Explore my trading simulator, TradeScope')}
       </article>
       <article id="question">${eyebrow('04 / A question I’m carrying')}<h2>${esc(libraryNotes.Homer.text)}</h2>
         <p>It’s a question I left beside Homer in the Library. It feels a little different to ask it in my last year here.</p>
