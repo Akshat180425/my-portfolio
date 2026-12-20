@@ -12,23 +12,15 @@ Suppose he has been told something in confidence. A few evenings later, in compa
 
 For that second, being interesting matters more to him than keeping his word.
 
-The room laughs. Somebody asks a question. He hears himself answering it, already wishing the conversation would move on. By the time it does, he knows he will have to make a telephone call. He walks home trying to remember who arrived at the table halfway through the story and whether the person seated furthest from him could have heard.
+Somebody asks a question. He hears himself answering it, already wishing the conversation would move on. By the time it does, he knows he will have to make a telephone call. He walks home trying to remember who arrived at the table halfway through the story and whether the person seated furthest from him could have heard.
 
 I want to grant him, at the outset, the full sincerity of his remorse. It would be very easy to arrange for him to make excuses, complain about the severity of the consequences and thereby relieve the rest of us of the difficulty of taking his grief seriously. Let us give him the best apology he is capable of making and see what remains difficult afterwards.
 
-He calls his friend before the story can reach him by another route. He tells him what he said, who heard it and what was asked afterwards. He resists the temptation to improve his account by attributing the revelation to a moment of absent-mindedness. He remembers the second in which he decided to go ahead.
-
-Towards the end of the call, his friend asks him a question he had failed to anticipate.
-
-*Did they laugh?*
-
-Of all the things he has had to admit that evening, this is the one he finds hardest to say aloud.
+He call his friend and tells him what he said, who heard it, and what was asked afterwards. He resists the temptation to improve his account by attributing the revelation to a moment of absent-mindedness. He remembers the second in which he decided to go ahead.
 
 What must it be like to discover that somebody who once came to you for consolation now needs it because of you? Your first instinct is to go to him. You know the way to his house, which side of the bed he will be sitting on, how long to sit beside him before asking a question. And now there is a chance that the sound of your voice at the door will make his evening worse.
 
-There is work he can do immediately. He asks his friend what, if anything, he would like said to the people who were there. With his consent, he goes back to them individually. He corrects the impression he created, asks them to keep the matter to themselves and accepts the embarrassment of telling a roomful of acquaintances, one at a time, that he had no business entertaining them at his friend’s expense.
-
-One of them assures him that it was all in good fun. A week ago he would have been grateful for the assistance. This time he says that he would prefer it if the story ended here.
+There is work he can do immediately. He asks his friend what, if anything, he would like said to the people who were there. With his consent, he goes back to them individually. He corrects the impression he created, asks them to keep the matter to themselves and accepts the embarrassment of telling a roomful of acquaintances, one at a time, that the story was never his to tell.
 
 He cannot tell how far it has travelled. He tells his friend that too.
 
@@ -60,7 +52,7 @@ How does a man establish that he can now be trusted with something precious when
 
 And with what moral authority can he request that the person who has already paid the price of his education should finance his examination as well?
 
-I should like to sit beside the other friend for a moment. He had picked up his telephone to share the news. He had even begun the message. Then, quite without invitation, he had pictured a group of people he scarcely knew laughing at a table. He put the telephone down.
+I should like to sit beside the other friend for a moment. He had picked up his telephone to share the news. He had even begun the message. Then, for the first time in all the years he had been writing to this man, he wondered who else might hear the news. He put the telephone down.
 
 Which of these two men, at that moment, would I have the heart to hurry?
 
