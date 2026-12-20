@@ -4,7 +4,7 @@ import { projectCard } from '../components/project-card.mjs';
 import { additions, currentBook, displayDate } from '../data/present.mjs';
 
 function ofLate() {
-  return `<section class="of-late wrap" aria-labelledby="late-title">
+  return `<section id="of-late" class="of-late wrap" aria-labelledby="late-title">
     <div>${eyebrow('04 / Recent additions')}<h2 id="late-title">Of <em>Late.</em></h2></div>
     <ul>${additions.map(item => `<li><a href="${esc(item.href)}">
       <time datetime="${item.date.slice(0, 7)}">${displayDate(item.date, false)}</time>
