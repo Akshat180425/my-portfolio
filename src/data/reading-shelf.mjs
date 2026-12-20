@@ -12,7 +12,7 @@ export const readingShelf = {
     horizon: ['The Trial'],
   },
   'Fyodor Dostoevsky': {
-    read: ['White Nights', 'Notes from Underground'],
+    read: ['White Nights', 'Notes from Underground', 'Bobok'],
     current: ['The Brothers Karamazov'],
     horizon: ['The Idiot', 'Crime and Punishment'],
   },
@@ -58,3 +58,14 @@ export const authorAnchor = name => name.toLowerCase().normalize('NFKD').replace
 export const shelfSearchText = shelf => shelf
   ? [shelf.collection || '', ...(shelf.read || []), ...(shelf.current || []), ...(shelf.horizon || [])].join(' ')
   : '';
+
+// Books by writers without an individual author shelf.
+export const bookStatus = { read: 'Read', horizon: 'On the horizon' };
+export const otherReads = [
+  { id: '1984', title: '1984', author: 'George Orwell', status: 'read' },
+  { id: 'and-then-there-were-none', title: 'And Then There Were None', author: 'Agatha Christie', status: 'read' },
+  { id: 'pride-and-prejudice', title: 'Pride and Prejudice', author: 'Jane Austen', status: 'read' },
+  { id: 'the-alchemist', title: 'The Alchemist', author: 'Paulo Coelho', status: 'read' },
+  { id: 'the-invisible-man', title: 'The Invisible Man', author: 'H. G. Wells', status: 'read' },
+  { id: 'the-silent-patient', title: 'The Silent Patient', author: 'Alex Michaelides', status: 'read' },
+].sort((a, b) => compareText(a.title, b.title));

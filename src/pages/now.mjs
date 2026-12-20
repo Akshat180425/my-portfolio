@@ -1,3 +1,4 @@
+import { identityEssay } from '../data/prose.mjs';
 import { personal } from '../data/content.mjs';
 import { authorAnchor } from '../data/reading-shelf.mjs';
 import { currentBook, updated, displayDate } from '../data/present.mjs';
@@ -24,6 +25,7 @@ export default function nowPage() {
       <article id="question">${eyebrow('04 / A question I’m carrying')}<h2>How much of who I am is a consequence of who I once needed to be?</h2>
         <p>The next time I catch myself saying, “That’s just how I am,” I’d like to pause and try finishing a different sentence.</p>
         <p><em>“I first learnt to be this way when…”</em></p>
+        ${link(identityEssay.href, 'Read the essay')}
       </article>
     </div>
     <aside class="now-sidebar" aria-label="Between the work">

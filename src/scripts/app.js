@@ -9,33 +9,39 @@
   dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog?.addEventListener('close', () => document.documentElement.classList.remove('index-open'));
 
+  // Author spines also work when the corresponding row was filtered out.
   function openLibraryEntry() {
     const target = document.getElementById(location.hash.slice(1));
-    if (target?.matches('details.influence-details')) target.open = true;
-  }
-  if (document.querySelector('#library-results')) {
-    openLibraryEntry();
-    window.addEventListener('hashchange', openLibraryEntry);
+    if (!target?.matches('details.influence-details, .other-book')) return;
+    if (target.closest('[hidden]')) {
+      currentFilter = 'All';
+      search.value = '';
+      updateLibrary();
+    }
+    if (target.matches('details')) target.open = true;
+    target.scrollIntoView({ block: 'start' });
   }
 
+
+  const normalise = text => text.toLocaleLowerCase().replace(/[‘’]/g, "'");
   const filters = [...document.querySelectorAll('[data-filter]')];
   const search = document.querySelector('#library-search');
   let currentFilter = 'All';
   const updateLibrary = () => {
-    const query = (search?.value || '').trim().toLocaleLowerCase();
+    const query = normalise((search?.value || '').trim());
     let total = 0;
     document.querySelectorAll('.library-group').forEach(group => {
       const matchesCategory = currentFilter === 'All' || group.dataset.category === currentFilter;
       let visible = 0;
       group.querySelectorAll('[data-name]').forEach(item => {
-        const show = matchesCategory && (item.dataset.search || item.dataset.name).includes(query);
+        const show = matchesCategory && normalise(item.dataset.search || item.dataset.name).includes(query);
         item.hidden = !show;
         const details = item.querySelector('details');
         if (!show && details) details.open = false;
         if (show && query && !item.dataset.name.includes(query) && details) details.open = true;
         const reflection = item.querySelector('.word-reflection');
         if (!show && reflection) reflection.open = false;
-        if (show && query && reflection?.querySelector('.reflection-body').textContent.toLocaleLowerCase().includes(query)) reflection.open = true;
+        if (show && query && reflection && normalise(reflection.querySelector('.reflection-body').textContent).includes(query)) reflection.open = true;
         if (show) visible++;
       });
       group.hidden = visible === 0;
@@ -48,6 +54,16 @@
   filters.forEach(button => button.addEventListener('click', () => { currentFilter = button.dataset.filter; updateLibrary(); }));
   search?.addEventListener('input', updateLibrary);
   document.querySelector('#reset-library')?.addEventListener('click', () => { currentFilter = 'All'; search.value = ''; updateLibrary(); search.focus(); });
+
+  if (search) {
+    openLibraryEntry();
+    window.addEventListener('hashchange', openLibraryEntry);
+    document.querySelectorAll('.shelf-books a').forEach(spine => {
+      spine.addEventListener('click', () => {
+        if (spine.hash === location.hash) openLibraryEntry();
+      });
+    });
+  }
 
   // Choose once per visit, never on a timer while someone is reading.
   const featuredSlot = document.querySelector('[data-featured-slot]');

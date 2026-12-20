@@ -5,7 +5,7 @@ export const pageDescriptions = {
   projects: 'Explore Convo, Ledgerly, and TradeScope: detailed project studies with product walkthroughs, architecture, engineering challenges, and source code.',
   library: 'A personal library of philosophy and literature: passages from Camus, Kafka, Buddha, and others, with context and reflections by Akshat Bawa.',
   'listening-room': 'The music Akshat Bawa returns to: favourite artists, songs across genres and languages, and a personal Spotify playlist.',
-  marginalia: 'Original writing by Akshat Bawa: English and Hindi poetry, short reflections, and lines on love, self-respect, and becoming.',
+  marginalia: 'Original writing by Akshat Bawa. Explore poems in English and Hindi, short reflections, essays and Letters to No One.',
   now: 'What Akshat Bawa is working on, reading, listening to and thinking about in his final year at IIT Ropar.',
   contact: 'Write to Akshat Bawa about a project, a book recommendation, a question or a shared interest.',
 };

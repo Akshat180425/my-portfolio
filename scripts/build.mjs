@@ -15,6 +15,9 @@ import teachingPage from '../src/pages/teaching.mjs';
 import internshipPage from '../src/pages/internship.mjs';
 import collectionPage, { collections } from '../src/pages/collection.mjs';
 
+import { writing, sections, sectionPath } from '../src/data/prose.mjs';
+import { prosePage, proseIndex } from '../src/pages/prose.mjs';
+
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = path.resolve(root, 'dist');
 
@@ -29,8 +32,8 @@ const documents = Object.entries(pageRenderers).map(([id, render]) => [
   shell(id, render()),
 ]);
 const extraRoutes = [];
-function detailDocument(parent, url, body, title, description) {
-  documents.push([`${url.slice(1)}index.html`, shell(parent, body, { path: url, title: `${title} — Akshat Bawa`, description })]);
+function detailDocument(parent, url, body, title, description, reader = false) {
+  documents.push([`${url.slice(1)}index.html`, shell(parent, body, { reader, path: url, title: `${title} — Akshat Bawa`, description })]);
   extraRoutes.push(url);
 }
 for (const project of projects) {
@@ -46,6 +49,16 @@ for (const [kind, collection] of Object.entries(collections)) {
   }
   for (let page = 1; page <= Math.ceil(collection.entries.length / collectionSize); page++) {
     detailDocument('marginalia', collectionPath(kind, page), collectionPage(kind, page), `${collection.title}${page > 1 ? ` — Page ${page}` : ''}`, collection.description + ` Page ${page} of ${Math.ceil(collection.entries.length / collectionSize)}.`);
+  }
+}
+for (const [kind, entries] of Object.entries(writing)) {
+  const section = sections[kind];
+  for (let page = 1; page <= Math.ceil(entries.length / collectionSize); page++) {
+    detailDocument('marginalia', sectionPath(kind, page), proseIndex(kind, page),
+      `Yours, in Thought — ${section}${page > 1 ? ' · ' + page : ''}`, 'An attempt to think in sentences. ' + section + ' by Akshat Bawa.');
+  }
+  for (const entry of entries) {
+    detailDocument('marginalia', entry.href, prosePage(entry), entry.title, `${entry.title} · Yours, in Thought · Akshat Bawa`, true);
   }
 }
 for (const poem of poems) {

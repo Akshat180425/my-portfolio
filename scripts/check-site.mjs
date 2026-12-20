@@ -3,6 +3,10 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { basePath, origin } from '../src/config/site.mjs';
+import { identityEssay, sectionPath, writing } from '../src/data/prose.mjs';
+import { collectionSize } from '../src/data/fragments.mjs';
+import { bookStatus, otherReads, readingShelf } from '../src/data/reading-shelf.mjs';
+import { esc } from '../src/components/ui.mjs';
 
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const files = [];
@@ -51,4 +55,41 @@ for (const id of ['convo', 'ledgerly', 'tradescope']) {
   assert.ok((html.match(/data-demo-frame/g) || []).length >= 3);
   assert.ok(!html.includes('data-demo-frame hidden'), 'No-JavaScript frames must remain readable');
 }
-console.log(`Checked ${files.length} HTML files, ${links} local references, and sharing metadata for ${socialPages} content pages.`);
+// Validate each static page before JavaScript replaces the list for search.
+const pageAt = route => fs.readFileSync(path.join(root, route, 'index.html'), 'utf8');
+const shelf = pageAt('/library/');
+const hasLink = (html, url) => html.includes(`href="${basePath}${url}"`);
+assert.ok(hasLink(pageAt('/now/'), identityEssay.href));
+assert.ok(hasLink(pageAt('/marginalia/'), sectionPath('essays')));
+assert.ok(shelf.includes('id="further-along-the-shelf"'));
+for (const book of otherReads) {
+  assert.ok(!readingShelf[book.author], 'Use the existing author shelf for ' + book.title);
+  const row = shelf.split(`<li id="${book.id}"`)[1]?.split('</li>')[0];
+  assert.ok(row?.includes(`class="book-status book-status-${book.status}">${bookStatus[book.status]}</span>`), book.title);
+}
+for (const [, anchor] of shelf.matchAll(/class="book b\d+" href="#([^"]+)"/g)) {
+  assert.ok(shelf.includes(`id="${anchor}"`), 'Missing author ' + anchor);
+}
+const entries = Object.values(writing).flat();
+assert.equal(new Set(entries.map(p => p.href)).size, entries.length);
+for (const [kind, pieces] of Object.entries(writing)) {
+  for (let start = 0; start < pieces.length; start += collectionSize) {
+    const list = pageAt(sectionPath(kind, start / collectionSize + 1)).split('<template')[0];
+    const rows = [...list.matchAll(/class="prose-row" data-entry="([^"]+)"/g)];
+    assert.deepEqual(rows.map(row => row[1]), pieces.slice(start, start + collectionSize).map(p => p.slug));
+  }
+  for (const [i, p] of pieces.entries()) {
+    const html = pageAt(p.href);
+    const article = html.match(/<article[^>]*>([\s\S]*?)<\/article>/)?.[1];
+    assert.ok(article?.includes(esc(p.title)), p.href);
+    assert.ok(html.includes('data-reader') && hasLink(html, p.back));
+    if (p.silent) assert.equal(article.trim(), '<h1>Dear O’Brien,</h1>');
+    assert.equal(article.includes('class="signature"'), kind === 'letters' && !p.silent);
+    for (const other of [pieces[i-1], pieces[i+1]].filter(Boolean)) assert.ok(hasLink(html, other.href));
+    if (p.source) {
+      assert.ok(hasLink(shelf, p.href) && hasLink(html, p.source.href));
+      assert.ok(shelf.includes(`id="${p.source.href.split('#')[1]}"`));
+    }
+  }
+}
+console.log(`Checked ${files.length} HTML files, ${links} local references, ${entries.length} essays and letters, and sharing metadata for ${socialPages} content pages.`);

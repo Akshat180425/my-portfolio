@@ -42,9 +42,10 @@
     return a;
   }
 
+  const normalise = s => s.toLocaleLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, ' ');
   function render({ focus = false, historyMode = '' } = {}) {
-    const query = state.q.trim().toLocaleLowerCase();
-    const matching = items.filter(item => (state.filter === 'All' || item.category === state.filter) && item.search.toLocaleLowerCase().includes(query));
+    const query = normalise(state.q.trim());
+    const matching = items.filter(item => (state.filter === 'All' || item.category === state.filter) && normalise(item.search).includes(query));
     const totalPages = Math.max(1, Math.ceil(matching.length / size));
     state.page = Math.min(state.page, totalPages);
     const start = (state.page - 1) * size;
@@ -73,7 +74,7 @@
       if (state.page < totalPages) pager.append(pageLink(state.page + 1, 'Next →', false, 'next'));
     }
     if (historyMode) history[historyMode]({}, '', pageUrl(state.page));
-    if (focus) { title.focus({ preventScroll: true }); title.scrollIntoView({ block: 'start' }); }
+    if (focus) { title.focus({ preventScroll: true }); (root.querySelector('.prose-tools') || title).scrollIntoView({ block: 'start' }); }
   }
 
   function restore() {
