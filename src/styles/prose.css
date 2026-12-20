@@ -39,14 +39,18 @@
 /* Library */
 .influence-details, .other-book, #further-along-the-shelf { scroll-margin-top:100px; }
 .shelf-books a:focus-visible { outline:2px solid var(--gold); outline-offset:3px; z-index:1; }
-.other-book { padding-block:21px; border-top:1px solid var(--line); }
-.book-record { display:flex; align-items:baseline; justify-content:space-between; gap:10px 18px; flex-wrap:wrap; }
-.book-record > div { flex:1 1 185px; min-width:0; overflow-wrap:anywhere; }
-.book-status { display:inline-block; padding:5px 10px; border:1px solid #a6b99555; border-radius:3px; color:#c0cead; background:#a6b9950b; font:600 10px/1.4 var(--sans); letter-spacing:.08em; white-space:nowrap; }
+.book-heading { min-width:0; line-height:1.2; overflow-wrap:anywhere; }
+.book-byline { display:block; margin-top:5px; font:400 12px/1.5 var(--sans); color:var(--muted); }
+.book-ending { display:inline-block; max-width:100%; }
+.book-status { display:inline-block; vertical-align:middle; margin-left:9px; padding:3px 7px; border:1px solid #a6b99555; border-radius:3px; color:#c0cead; background:#a6b9950b; font:600 10px/1.35 var(--sans); letter-spacing:.05em; white-space:nowrap; }
 .book-status-horizon { color:var(--gold); border-color:#c5a77555; background:#c5a7750b; }
-.other-book h3 { font-size:clamp(26px,2.2vw,34px); }
-.other-book p:not(.eyebrow) { font-size:13px; color:var(--body); }
-.other-book:target h3 { color:var(--gold); }
+.other-book .influence-plus { justify-self:center; width:14px; line-height:14px; }
+.other-book .influence-note { padding-block:2px 20px; }
+.other-book .correspondence { margin-top:0; gap:0; }
+.other-book .correspondence + .correspondence { margin-top:15px; }
+.other-book .correspondence .eyebrow { margin-bottom:3px; }
+.other-book .correspondence a { font:italic 500 22px/1.3 var(--serif); gap:12px; }
+.other-book .correspondence a > span { color:var(--gold); font:16px var(--sans); }
 .correspondence { display:grid; justify-items:start; gap:10px; margin-top:22px; }
 .correspondence .text-link { white-space:normal; text-align:left; line-height:1.55; }
 @media (max-width: 700px) {

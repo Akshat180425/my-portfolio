@@ -62,15 +62,19 @@ const hasLink = (html, url) => html.includes(`href="${basePath}${url}"`);
 assert.ok(hasLink(pageAt('/now/'), identityEssay.href));
 assert.ok(hasLink(pageAt('/marginalia/'), sectionPath('essays')));
 assert.ok(shelf.includes('id="further-along-the-shelf"'));
+const entries = Object.values(writing).flat();
 for (const book of otherReads) {
   assert.ok(!readingShelf[book.author], 'Use the existing author shelf for ' + book.title);
   const row = shelf.split(`<li id="${book.id}"`)[1]?.split('</li>')[0];
   assert.ok(row?.includes(`class="book-status book-status-${book.status}">${bookStatus[book.status]}</span>`), book.title);
+  const related = entries.filter(piece => piece.source?.book === book.title);
+  assert.equal(row.includes('<details'), related.length > 0, book.title);
+  assert.equal(row.includes('class="influence-plus"'), related.length > 0, book.title);
+  for (const piece of related) assert.ok(hasLink(row.split('</summary>')[1], piece.href), piece.title);
 }
 for (const [, anchor] of shelf.matchAll(/class="book b\d+" href="#([^"]+)"/g)) {
   assert.ok(shelf.includes(`id="${anchor}"`), 'Missing author ' + anchor);
 }
-const entries = Object.values(writing).flat();
 assert.equal(new Set(entries.map(p => p.href)).size, entries.length);
 for (const [kind, pieces] of Object.entries(writing)) {
   for (let start = 0; start < pieces.length; start += collectionSize) {

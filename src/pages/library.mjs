@@ -6,25 +6,45 @@ import { fragments } from '../data/fragments.mjs';
 import { fragmentCard } from '../components/writing.mjs';
 import { library, libraryNotes } from '../data/content.mjs';
 import { pageHead, esc, external, link } from '../components/ui.mjs';
-import { lettersFor } from '../data/prose.mjs';
+import { writingFor } from '../data/prose.mjs';
 
-function correspondence(letters, book) {
-  if (!letters.length) return '';
-  return `<div class="correspondence"><p class="eyebrow">Correspondence${book ? ' · ' + esc(book) : ''}</p>${letters.map(letter => link(letter.href, esc(letter.title))).join('')}</div>`;
+function relatedWriting(entries, book) {
+  return ['letters', 'essays'].map(kind => {
+    const pieces = entries.filter(entry => entry.kind === kind);
+    if (!pieces.length) return '';
+    const label = kind === 'letters' ? 'Correspondence' : (pieces.length === 1 ? 'Essay' : 'Essays');
+    return `<div class="correspondence"><p class="eyebrow">${label}${book ? ' · ' + esc(book) : ''}</p>${pieces.map(piece => link(piece.href, esc(piece.title))).join('')}</div>`;
+  }).join('');
+}
+
+function libraryRow(index, heading, note, anchor) {
+  const label = `<span class="influence-number">${String(index + 1).padStart(2, '0')}</span>${heading}`;
+  if (!note) return `<div class="book-record">${label}</div>`;
+  return `<details class="influence-details"${anchor ? ` id="${anchor}"` : ''}>
+    <summary>${label}<span class="influence-plus" aria-hidden="true">+</span></summary>
+    <div class="influence-note">${note}</div>
+  </details>`;
+}
+
+function bookRow({ title, author, id, status }, index) {
+  if (!Object.hasOwn(bookStatus, status)) throw new Error('Missing or invalid reading status for ' + title);
+  const pieces = writingFor(title);
+  const visible = [title, author, bookStatus[status]].join(' ').toLowerCase();
+  const search = [visible, ...pieces.map(piece => piece.title)].join(' ').toLowerCase();
+  // Keep the last word and its status together when a title wraps.
+  const split = title.lastIndexOf(' ') + 1;
+  const tag = `<span class="book-status book-status-${status}">${bookStatus[status]}</span>`;
+  const heading = `<span class="book-heading">${esc(title.slice(0, split))}<span class="book-ending">${esc(title.slice(split))}${tag}</span>
+    <span class="book-byline">${esc(author)}</span></span>`;
+  return `<li id="${id}" class="other-book" data-name="${esc(visible)}" data-search="${esc(search)}">
+    ${libraryRow(index, heading, relatedWriting(pieces))}
+  </li>`;
 }
 
 function otherBooks() {
   return `<section class="library-group" id="further-along-the-shelf" data-category="Literature">
     <div class="library-group-title"><span class="eyebrow">03 / Other reads</span><h2>Further along the shelf.</h2><p>Other books I’ve read and those I hope to pick up soon.</p></div>
-    <ul class="influence-list">${otherReads.map(({ title, author, id, status }) => {
-      if (!Object.hasOwn(bookStatus, status)) throw new Error('Missing or invalid reading status for ' + title);
-      const letters = lettersFor(title);
-      const search = [title, author, bookStatus[status], ...letters.map(entry => entry.title)].join(' ').toLowerCase();
-      return `<li id="${id}" class="other-book" data-name="${esc(title.toLowerCase())}" data-search="${esc(search)}">
-        <div class="book-record"><div><h3>${esc(title)}</h3><p>${esc(author)}</p></div>
-          <span class="book-status book-status-${status}">${bookStatus[status]}</span></div>
-        ${correspondence(letters)}</li>`;
-    }).join('')}</ul>
+    <ul class="influence-list">${otherReads.map(bookRow).join('')}</ul>
   </section>`;
 }
 
@@ -36,9 +56,12 @@ function spines() {
 function libraryEntry(name,j) {
  const note=libraryNotes[name] || {type:'note',text:'A personal note to come.'};
  const books = readingShelf[name]?.read || [];
- const letters = books.flatMap(lettersFor);
- const searchText=[name,...letters.map(entry=>entry.title),note.text,note.attribution||'',reflectionSearchText(influenceReflections[name]),shelfSearchText(readingShelf[name])].join(' ').toLowerCase();
- return `<li data-name="${esc(name.toLowerCase())}" data-search="${esc(searchText)}"><details class="influence-details" id="${authorAnchor(name)}"><summary><span class="influence-number">${String(j+1).padStart(2,'0')}</span><span>${esc(name)}</span><span class="influence-plus" aria-hidden="true">+</span></summary><div class="influence-note">${authorShelf(name)}<p class="eyebrow">What stayed with me</p>${note.type==='quote'?`<blockquote>“${esc(note.text)}”</blockquote><cite>${external(note.source,esc(note.attribution),'note-source')}</cite>`:`<p class="note-kind">${note.type==='question'?'A question to sit with':'A personal note'}</p><p class="reflection-text">${esc(note.text)}</p>${note.type==='question'?'<p class="reflection-caption">An open reflection prompt.</p>':''}`}${reflectionPanel(influenceReflections[name])}${books.map(title => correspondence(lettersFor(title), title)).join('')}</div></details></li>`;
+ const pieces = books.flatMap(writingFor);
+ const searchText=[name,...pieces.map(entry=>entry.title),note.text,note.attribution||'',reflectionSearchText(influenceReflections[name]),shelfSearchText(readingShelf[name])].join(' ').toLowerCase();
+ const noteBody = `${authorShelf(name)}<p class="eyebrow">What stayed with me</p>${note.type==='quote'?`<blockquote>“${esc(note.text)}”</blockquote><cite>${external(note.source,esc(note.attribution),'note-source')}</cite>`:`<p class="note-kind">${note.type==='question'?'A question to sit with':'A personal note'}</p><p class="reflection-text">${esc(note.text)}</p>${note.type==='question'?'<p class="reflection-caption">An open reflection prompt.</p>':''}`}${reflectionPanel(influenceReflections[name])}${books.map(title => relatedWriting(writingFor(title), title)).join('')}`;
+ return `<li data-name="${esc(name.toLowerCase())}" data-search="${esc(searchText)}">
+   ${libraryRow(j, `<span>${esc(name)}</span>`, noteBody, authorAnchor(name))}
+ </li>`;
 }
 
 export default function libraryPage() {

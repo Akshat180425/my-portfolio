@@ -18,7 +18,8 @@
       search.value = '';
       updateLibrary();
     }
-    if (target.matches('details')) target.open = true;
+    const details = target.matches('details') ? target : target.querySelector('details');
+    if (details) details.open = true;
     target.scrollIntoView({ block: 'start' });
   }
 

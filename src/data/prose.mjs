@@ -18,7 +18,8 @@ const order = {
   ],
 };
 
-const correspondence = {
+// Both essays and letters can be connected to a book by slug.
+const bookBySlug = {
   'dear-kafka': 'Before the Law',
   'dear-dreamer': 'White Nights',
   'dear-nastenka': 'White Nights',
@@ -54,7 +55,7 @@ function loadSection(kind) {
     if (!/^# [^\n]+$/.test(heading) || (silent ? paragraphs.join('') !== 'Dear O’Brien,' : !paragraphs.length)) {
       throw new Error('Check title or body for ' + slug);
     }
-    const source = sourceBook(correspondence[slug]);
+    const source = sourceBook(bookBySlug[slug]);
     const title = heading.slice(2);
     return {
       kind, slug, title, paragraphs, silent, source,
@@ -67,4 +68,4 @@ function loadSection(kind) {
 
 export const writing = { essays: loadSection('essays'), letters: loadSection('letters') };
 export const identityEssay = writing.essays.find(entry => entry.slug === 'who-i-once-needed-to-be');
-export const lettersFor = title => writing.letters.filter(entry => entry.source?.book === title);
+export const writingFor = title => [...writing.letters, ...writing.essays].filter(entry => entry.source?.book === title);
