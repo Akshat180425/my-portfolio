@@ -8,7 +8,7 @@ Give me an account of a disagreement and I could tell you who ought to apologise
 
 Lately people have developed a most inconvenient habit of telling me the other half of the story.
 
-A person I had privately convicted of indifference turns out to have spent the morning at a hospital. Somebody whose courage I admired had the considerable advantage of knowing, before he spoke, that the room agreed with him. A decision I had called foolish becomes, after the introduction of one small financial detail, the only one I can imagine making.
+A person I had privately convicted of indifference turns out to have spent the morning at a hospital. The man I admired for speaking his mind had taken the precaution of finding out that the room agreed with him. A decision I had called foolish becomes, after the introduction of one small financial detail, the only one I can imagine making.
 
 I miss you most when I have just finished a particularly elegant argument and can already see the objection that will require me to dismantle it.
 

@@ -62,13 +62,19 @@ assert.ok(hasLink(pageAt('/now/'), identityEssay.href));
 assert.ok(hasLink(pageAt('/marginalia/'), sectionPath('essays')));
 assert.ok(shelf.includes('id="further-along-the-shelf"'));
 const entries = Object.values(writing).flat();
+assert.equal(new Set(otherReads.map(book => book.title)).size, otherReads.length, 'Duplicate shelf title');
+assert.equal(new Set(otherReads.map(book => book.id)).size, otherReads.length, 'Duplicate shelf anchor');
 for (const book of otherReads) {
   assert.ok(!readingShelf[book.author], 'Use the existing author shelf for ' + book.title);
   const row = shelf.split(`<li id="${book.id}"`)[1]?.split('</li>')[0];
   assert.ok(row?.includes(`class="book-status book-status-${book.status}">${bookStatus[book.status]}</span>`), book.title);
+  assert.ok(row.includes(`data-category="${book.category ?? 'Literature'}"`), book.title);
+  const tag = row.indexOf('class="book-status ');
+  assert.ok(row.indexOf('class="book-byline"') < tag, book.title);
   const related = entries.filter(piece => piece.source?.book === book.title);
   assert.equal(row.includes('<details'), related.length > 0, book.title);
   assert.equal(row.includes('class="influence-plus"'), related.length > 0, book.title);
+  if (related.length) assert.ok(tag < row.indexOf('class="influence-plus"'), book.title);
   for (const piece of related) assert.ok(hasLink(row.split('</summary>')[1], piece.href), piece.title);
 }
 for (const [, anchor] of shelf.matchAll(/class="book b\d+" href="#([^"]+)"/g)) {
@@ -94,6 +100,12 @@ for (const [kind, pieces] of Object.entries(writing)) {
     assert.ok(html.includes('data-reader') && hasLink(html, p.back));
     if (p.silent) assert.equal(article.trim(), '<h1>Dear O’Brien,</h1>');
     assert.equal(article.includes('class="signature"'), kind === 'letters' && !p.silent);
+    if (kind === 'letters' && !p.silent) {
+      const notes = p.paragraphs.filter(line => /^(?:P\.)+S\.\s/.test(line));
+      const [body, afterSignature] = article.split('class="signature"');
+      assert.ok(!body.includes('class="postscript"'), p.href);
+      assert.equal(afterSignature.split('class="postscript"').length - 1, notes.length, p.href);
+    }
     for (const other of [pieces[i-1], pieces[i+1]].filter(Boolean)) assert.ok(hasLink(html, other.href));
     if (p.source) {
       assert.ok(hasLink(shelf, p.href) && hasLink(html, p.source.href));

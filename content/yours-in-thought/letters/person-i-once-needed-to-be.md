@@ -10,7 +10,7 @@ I know something of the hours you put into making us manageable. The bus routes 
 
 There are days I still take enormous pleasure in your competence. Put an unexpected difficulty in front of me and, after the initial indignation, I can feel you pulling up a chair.
 
-I owe you an apology for the way I have spoken about you lately. Armed with the considerable advantages of hindsight and a quieter afternoon, I have been going through your decisions with a red pen. Too guarded here. Too eager to be useful there. An unfortunate reluctance to say what we wanted, evident throughout.
+I owe you an apology for the way I have spoken about you lately. I have been going through your decisions with a red pen and a copy of the answers. Too guarded here. Too eager to be useful there. An unfortunate reluctance to say what we wanted, evident throughout.
 
 I neglected to mark the paper for the question you were actually asked.
 

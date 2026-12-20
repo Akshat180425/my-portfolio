@@ -26,23 +26,20 @@ function libraryRow(index, heading, note, anchor) {
   </details>`;
 }
 
-function bookRow({ title, author, id, status }, index) {
+function bookRow({ title, author, id, status, category = 'Literature' }, index) {
   if (!Object.hasOwn(bookStatus, status)) throw new Error('Missing or invalid reading status for ' + title);
   const pieces = writingFor(title);
   const visible = [title, author, bookStatus[status]].join(' ').toLowerCase();
   const search = [visible, ...pieces.map(piece => piece.title)].join(' ').toLowerCase();
-  // Keep the last word and its status together when a title wraps.
-  const split = title.lastIndexOf(' ') + 1;
   const tag = `<span class="book-status book-status-${status}">${bookStatus[status]}</span>`;
-  const heading = `<span class="book-heading">${esc(title.slice(0, split))}<span class="book-ending">${esc(title.slice(split))}${tag}</span>
-    <span class="book-byline">${esc(author)}</span></span>`;
-  return `<li id="${id}" class="other-book" data-name="${esc(visible)}" data-search="${esc(search)}">
+  const heading = `<span class="book-heading">${esc(title)}<span class="book-byline">${esc(author)}</span></span>${tag}`;
+  return `<li id="${id}" class="other-book" data-category="${esc(category)}" data-name="${esc(visible)}" data-search="${esc(search)}">
     ${libraryRow(index, heading, relatedWriting(pieces))}
   </li>`;
 }
 
 function otherBooks() {
-  return `<section class="library-group" id="further-along-the-shelf" data-category="Literature">
+  return `<section class="library-group" id="further-along-the-shelf">
     <div class="library-group-title"><span class="eyebrow">03 / Other reads</span><h2>Further along the shelf.</h2><p>Other books I’ve read and those I hope to pick up soon.</p></div>
     <ul class="influence-list">${otherReads.map(bookRow).join('')}</ul>
   </section>`;

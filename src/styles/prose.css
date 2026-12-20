@@ -40,10 +40,10 @@
 /* Library */
 .influence-details, .other-book, #further-along-the-shelf { scroll-margin-top:100px; }
 .shelf-books a:focus-visible { outline:2px solid var(--gold); outline-offset:3px; z-index:1; }
-.book-heading { min-width:0; line-height:1.2; overflow-wrap:anywhere; }
+.other-book :is(.book-record, .influence-details > summary) { grid-template-columns:40px minmax(0,1fr) max-content 20px; }
+.book-heading { min-width:0; line-height:1.2; overflow-wrap:anywhere; text-wrap:pretty; }
 .book-byline { display:block; margin-top:5px; font:400 12px/1.5 var(--sans); color:var(--muted); }
-.book-ending { display:inline-block; max-width:100%; }
-.book-status { display:inline-block; vertical-align:middle; margin-left:9px; padding:3px 7px; border:1px solid #a6b99555; border-radius:3px; color:#c0cead; background:#a6b9950b; font:600 10px/1.35 var(--sans); letter-spacing:.05em; white-space:nowrap; }
+.book-status { justify-self:end; padding:3px 7px; border:1px solid #a6b99555; border-radius:3px; color:#c0cead; background:#a6b9950b; font:600 10px/1.35 var(--sans); letter-spacing:.05em; white-space:nowrap; }
 .book-status-horizon { color:var(--gold); border-color:#c5a77555; background:#c5a7750b; }
 .other-book .influence-plus { justify-self:center; width:14px; line-height:14px; }
 .other-book .influence-note { padding-block:2px 20px; }
@@ -54,6 +54,13 @@
 .other-book .correspondence a > span { color:var(--gold); font:16px var(--sans); }
 .correspondence { display:grid; justify-items:start; gap:10px; margin-top:22px; }
 .correspondence .text-link { white-space:normal; text-align:left; line-height:1.55; }
+@media (max-width: 900px) {
+  .other-book :is(.book-record, .influence-details > summary) { grid-template-columns:25px minmax(0,1fr) max-content 20px; gap:10px; }
+}
+@media (max-width: 390px), (min-width:651px) and (max-width:760px) {
+  .other-book :is(.book-record, .influence-details > summary) { grid-template-columns:18px minmax(0,1fr) max-content 16px; gap:7px; }
+  .book-status { padding:3px 5px; letter-spacing:.015em; }
+}
 @media (max-width: 700px) {
   .prose-tools { align-items:stretch; flex-direction:column; gap:0; }
   .prose-tools .search-box { max-width:none; width:100%; border-top:1px solid var(--line); }

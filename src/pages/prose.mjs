@@ -44,8 +44,9 @@ export function prosePage(piece) {
   const letter = kind === 'letters';
   const pieces = writing[kind];
   const i = pieces.indexOf(piece);
-  const postscript = paragraphs.at(-1).startsWith('P.S.') ? paragraphs.at(-1) : null;
-  const body = paragraphs.slice(0, postscript ? -1 : undefined);
+  const firstPostscript = letter ? paragraphs.findIndex(p => /^(?:P\.)+S\.\s/.test(p)) : -1;
+  const body = firstPostscript < 0 ? paragraphs : paragraphs.slice(0, firstPostscript);
+  const postscripts = paragraphs.slice(body.length);
   const neighbour = (entry, next) => entry ? `<a rel="${next ? 'next' : 'prev'}" href="${entry.href}">
     <span class="eyebrow">${next ? 'Next' : 'Previous'} ${letter ? 'letter' : 'essay'}</span>${esc(entry.title)}</a>` : '';
   return `<div class="poem-wrap prose-wrap wrap" data-reader>
@@ -55,7 +56,7 @@ export function prosePage(piece) {
         <div class="prose-body">
         ${body.map((p, n) => `<p${letter && n === 0 ? ' class="salutation"' : ''}>${format(p)}</p>`).join('\n')}
         ${letter ? '<p class="signature">Akshat Bawa</p>' : ''}
-        ${postscript ? `<p class="postscript">${format(postscript)}</p>` : ''}
+        ${postscripts.map(p => `<p class="postscript">${format(p)}</p>`).join('\n')}
         </div>`}
     </article>
     <div class="prose-after">

@@ -23,3 +23,5 @@ I will leave the keys beneath the stack of unfinished first attempts. The red pe
 I would ordinarily close by wishing you every success in your future endeavours. Having given the matter a little thought, I wish you a hobby.
 
 P.S. There is a sentence in the third paragraph I should still like to improve. I have arranged for this letter to be sent before I get the chance.
+
+P.P.S. I have revised the postscript.

@@ -8,11 +8,11 @@ I took it away yesterday in a fit of good sense. It was becoming difficult to ex
 
 Then, in the evening, I caught myself leaving space for you on the bed.
 
-I wonder whether you are as tired as I am. I have put you to some fairly unreasonable work. A word remembered slightly differently, a coincidence of timing, a light in a window that could have been left on by anybody. I have made you stand on the narrowest of ledges and called you a miracle each time you managed to keep your balance.
+Are you very tired? I have asked a great deal of you. A word remembered slightly differently, a coincidence of timing, a light in a window that could have been left on by anybody. I have made you stand on the narrowest of ledges and called you a miracle each time you managed to keep your balance.
 
 And whenever you slipped, I behaved as though you had betrayed me.
 
-I owe you a better account of the days you helped me through. There were mornings on which I had very little appetite for the business of getting up. You would suggest some modest possibility concerning the afternoon. A message, a change of mind, a little good news. Often the afternoon had no knowledge of the arrangement. By then I had bathed, eaten, gone out into the light and encountered a friend with a sufficiently ridiculous story to make me laugh in spite of myself.
+I owe you a better account of the days you helped me through. On mornings when I could see very little point in getting up, you would whisper something to me about the afternoon. A message, a change of mind, a little good news. Often the afternoon had no knowledge of the arrangement. By then I had bathed, eaten, gone out into the light and encountered a friend with a sufficiently ridiculous story to make me laugh in spite of myself.
 
 You got me as far as the afternoon. The friend took it from there.
 

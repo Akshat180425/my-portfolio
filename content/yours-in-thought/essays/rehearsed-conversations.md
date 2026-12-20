@@ -2,7 +2,7 @@
 
 In the better productions of my imagination, you let me finish.
 
-You sit opposite me, attentive and occasionally remorseful, while I deliver a fairly difficult speech with extraordinary composure. I remember the order in which things happened. I find the exact word for an injury I have so far been able to describe only by going over the whole incident again. When I pause, it is for effect.
+You sit opposite me, attentive and occasionally remorseful, while I deliver a fairly difficult speech without once having to stop for water. I remember the order in which things happened. I find the exact word for an injury I have so far been able to describe only by going over the whole incident again. When I pause, it is for effect.
 
 You then ask a question so perfectly suited to the second half of my argument that an intelligent member of the audience might begin to suspect we have the same scriptwriter.
 
@@ -10,11 +10,11 @@ We do.
 
 I am always a little embarrassed by how much work I put into writing the other person’s lines. A rehearsal might reasonably be expected to help me discover what I want to say. Mine frequently goes on to determine the circumstances under which I will be willing to hear a reply.
 
-In one version you are sorry. In another you are so thoroughly unreasonable that I can go away secure in the knowledge that I have done everything I could. Both endings provide considerable relief. A far more dangerous possibility is that you will remember something accurately that I have remembered to my advantage.
+In one version you are sorry. In another you are so thoroughly unreasonable that I can go away secure in the knowledge that I have done everything I could. I sleep well after either performance. What keeps me awake is the possibility that you will remember something accurately that I have remembered to my advantage.
 
 Or that you will be kind, and still want what I had hoped you would cease to want.
 
-There is a practical difficulty as well. The speech takes twelve minutes to deliver and has been in preparation for six weeks. The person who answers it will have had, at most, the time it takes me to draw breath. I have sometimes judged an answer formed under those conditions against one I had spent entire nights composing on the other person’s behalf.
+Consider the conditions under which I expect you to improvise. My speech takes twelve minutes to deliver and has been in preparation for six weeks. The person who answers it will have had, at most, the time it takes me to draw breath. I have sometimes judged an answer formed under those conditions against one I had spent entire nights composing on the other person’s behalf.
 
 I should allow for the difference in rehearsal time.
 
@@ -28,4 +28,4 @@ For the conversations that are still possible, I am trying to leave an untidy sp
 
 After that I have to trust somebody else with the next line.
 
-It is an alarming arrangement. On the few occasions when I can imagine consenting to it without complaint, I suspect I am curious enough to have a conversation.
+And on the rare evening when I am more curious about what you will say than anxious to deliver my speech, I think we might actually be ready to talk.

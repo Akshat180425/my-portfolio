@@ -59,13 +59,20 @@ export const shelfSearchText = shelf => shelf
   ? [shelf.collection || '', ...(shelf.read || []), ...(shelf.current || []), ...(shelf.horizon || [])].join(' ')
   : '';
 
-// Books by writers without an individual author shelf.
+// Individual titles without author reading shelves, including works cited in Philosophy.
 export const bookStatus = { read: 'Read', horizon: 'On the horizon' };
 export const otherReads = [
   { id: '1984', title: '1984', author: 'George Orwell', status: 'read' },
+  { id: 'a-good-girls-guide-to-murder', title: 'A Good Girl’s Guide to Murder', author: 'Holly Jackson', status: 'horizon' },
   { id: 'and-then-there-were-none', title: 'And Then There Were None', author: 'Agatha Christie', status: 'read' },
+  { id: 'dhammapada', title: 'Dhammapada', author: 'Sayings of the Buddha', status: 'horizon', category: 'Philosophy' },
+  { id: 'meditations', title: 'Meditations', author: 'Marcus Aurelius', status: 'read', category: 'Philosophy' },
   { id: 'pride-and-prejudice', title: 'Pride and Prejudice', author: 'Jane Austen', status: 'read' },
   { id: 'the-alchemist', title: 'The Alchemist', author: 'Paulo Coelho', status: 'read' },
+  { id: 'the-apology-of-socrates', title: 'The Apology of Socrates', author: 'Plato', status: 'horizon', category: 'Philosophy' },
+  { id: 'the-great-gatsby', title: 'The Great Gatsby', author: 'F. Scott Fitzgerald', status: 'horizon' },
   { id: 'the-invisible-man', title: 'The Invisible Man', author: 'H. G. Wells', status: 'read' },
   { id: 'the-silent-patient', title: 'The Silent Patient', author: 'Alex Michaelides', status: 'read' },
+  { id: 'thus-spoke-zarathustra', title: 'Thus Spoke Zarathustra', author: 'Friedrich Nietzsche', status: 'read', category: 'Philosophy' },
+  { id: 'to-kill-a-mockingbird', title: 'To Kill a Mockingbird', author: 'Harper Lee', status: 'horizon' },
 ].sort((a, b) => compareText(a.title, b.title));

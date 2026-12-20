@@ -16,7 +16,7 @@ Even as I write that, I catch myself borrowing the other person’s certainty. I
 
 I am rather fond of you even in that version of events.
 
-There are silences I would gladly interrupt. The one after a joke at somebody else’s expense. The one that follows a request for help when a roomful of people are studying their shoes. I hope I am quicker on those occasions than experience gives me reason to expect.
+I wish I found it as easy to break a silence after a joke at somebody else’s expense. Or when somebody has asked for help and a roomful of people are studying their shoes. On those occasions I can take an unforgivably long time to find my voice.
 
 You were doing no harm at all. You had come to let a little happiness take its time about leaving.
 

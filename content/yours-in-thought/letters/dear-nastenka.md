@@ -4,7 +4,7 @@ Dear Nastenka,
 
 I owe you a second read. The first time, I was in too much of a hurry to feel sorry for him.
 
-I had extended an extraordinary amount of sympathy to a man who had known you for four nights and remarkably little to a young woman who had spent a year waiting for somebody else. It helped his case, I think, that he was the one who walked me home at the end of the story.
+He had known you for four nights and had all my sympathy. You had waited a year for somebody else and had scarcely any of it. It helped his case, I think, that he was the one who walked me home at the end of the story.
 
 This time I tried to arrive a little earlier. I went back as far as the pin.
 
@@ -18,7 +18,7 @@ I am still troubled by a part of the fourth night. I wish you had been given a l
 
 It is so easy to arrange a sensible morning for other people.
 
-When you ran back to kiss him, for a moment I wanted you to stay. I suspect I shall always want that, somewhere in the business of reading those last pages. A reader can have a favourite outcome. What I owed you was the decency to distinguish my disappointment from your wrongdoing.
+When you ran back to kiss him, for a moment I wanted you to stay. I shall probably want it every time I get to that page. A reader can have a favourite outcome. What I owed you was the decency to distinguish my disappointment from your wrongdoing.
 
 I hope there was music at your wedding. I hope your grandmother was comfortably seated and that somebody took care to explain the little particulars she could no longer see.
 

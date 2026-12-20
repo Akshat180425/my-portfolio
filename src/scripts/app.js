@@ -32,9 +32,10 @@
     const query = normalise((search?.value || '').trim());
     let total = 0;
     document.querySelectorAll('.library-group').forEach(group => {
-      const matchesCategory = currentFilter === 'All' || group.dataset.category === currentFilter;
       let visible = 0;
       group.querySelectorAll('[data-name]').forEach(item => {
+        const category = item.dataset.category || group.dataset.category;
+        const matchesCategory = currentFilter === 'All' || category === currentFilter;
         const show = matchesCategory && normalise(item.dataset.search || item.dataset.name).includes(query);
         item.hidden = !show;
         const details = item.querySelector('details');

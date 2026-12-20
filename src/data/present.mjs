@@ -9,8 +9,8 @@ export const updated = '2026-12-18';
 // Newest first for items published together. Include only meaningful additions.
 export const additions = [
   { date: '2026-12-20', section: 'Essays', title: 'Yours, in Thought', href: sectionPath('essays') },
-  { date: '2026-12-20', section: 'Letters', title: 'Letters to No One', href: sectionPath('letters') },
   { date: '2026-12-20', section: 'Library', title: 'Further along the shelf', href: '/library/#further-along-the-shelf' },
+  { date: '2026-11', section: 'Letters', title: 'Letters to No One', href: sectionPath('letters') },
 ].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
 
 export function displayDate(date, includeDay = true) {

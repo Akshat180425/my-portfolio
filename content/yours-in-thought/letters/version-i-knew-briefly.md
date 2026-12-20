@@ -14,7 +14,7 @@ For some time I thought the way to find you again would be to assemble the origi
 
 You would have been halfway down the road by then, loudly negotiating the price of something none of us needed.
 
-There is a peculiar injustice in the way I remember you. You have been allowed to keep all your afternoons and very few of your nights. Whatever frightened you then has acquired the harmless proportions of a difficulty whose outcome I already know. I suspect if you could read this you would have a few corrections to make to my account of your happiness.
+I have been unfair to you in one respect. In my account of your life you get to keep all your afternoons and very few of your nights. Whatever frightened you then has acquired the harmless proportions of a difficulty whose outcome I already know. If you could read this, I imagine you would have a few corrections to make.
 
 Write them in the margins if you like. There is plenty of room.
 

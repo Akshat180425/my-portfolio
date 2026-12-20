@@ -10,7 +10,13 @@ It was the pension that did it. People in love can make a great many extravagant
 
 I think I understand something of what you lost when she ran towards him. On the following morning there was an entire set of quite ordinary decisions that you no longer had any reason to make.
 
-Do you know how often, in the first few pages, you make me laugh? Your concern for the health and appearance of the houses, your outrage over the fate of a favourite building, the extraordinary social life you have conducted with people who have no idea they know you. It seems a shame that those of us who have grown fond of you should speak almost exclusively of the few hours in which you were loved by a girl.
+I sometimes wonder whether you would have loved her quite as much had you been given sufficient time to know her.
+
+Forgive me. That came out rather more confidently than I intended. I can imagine loving somebody very dearly in four nights. What I cannot imagine is knowing, by the fourth, how much of that love belongs to her and how much to the sudden, almost unbearable pleasure of being able to use the word *we* when speaking of next winter.
+
+Perhaps in a year you would have loved her more. By then she would have had time to disagree with you on subjects of the utmost importance, disappoint you in three or four quite ordinary ways and surprise you with some small kindness you had never thought to put into any of your dreams. I wish you had been given the chance to meet that Nastenka too.
+
+Do you know how often, in the first few pages, you make me laugh? Your concern for the health and appearance of the houses, your outrage over the fate of a favourite building, the flourishing social life you have conducted with people who have no idea they know you. It seems a shame that those of us who have grown fond of you should speak almost exclusively of the few hours in which you were loved by a girl.
 
 There was a man walking about that city before she came along. Rather good company, too, if anybody had thought to ask.
 

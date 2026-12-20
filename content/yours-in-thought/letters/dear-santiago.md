@@ -4,11 +4,11 @@ Dear Santiago,
 
 I shall try to get this to you before morning. There is very little point in writing it afterwards. By then everybody will have acquired a magnificent confidence in your abilities.
 
-Tonight, as I understand it, a man has given away your savings and informed a number of armed strangers that you can turn yourself into the wind. He seems to have omitted the small courtesy of establishing whether you know how. I hope you will forgive me for being considerably less serene about his teaching methods than he is.
+Tonight, as I understand it, a man has given away your savings and informed a number of armed strangers that you can turn yourself into the wind. He seems to have omitted the small courtesy of establishing whether you know how. I wish I shared his composure.
 
 I keep thinking of the crystal merchant.
 
-Do you remember having an idea about serving tea in crystal glasses? There was a hill and there were tired people who had climbed it. There was a shop that could use their custom. A glass of tea brought all three into a rather elegant arrangement. You saw something that could be done with the materials at hand, and you did it. I should like to have been there on the first afternoon a customer bought the glass as well.
+Do you remember having an idea about serving tea in crystal glasses? People reached the top of the hill thirsty. In the shop you had shelf upon shelf of beautiful empty glasses. I love the small distance your mind had to travel to put the two together, and the fact that nobody else in the shop had travelled it. I should like to have been there on the first afternoon a customer bought the glass as well.
 
 What an agreeable thing to have, on a night like this, some evidence that you know how to pay attention.
 

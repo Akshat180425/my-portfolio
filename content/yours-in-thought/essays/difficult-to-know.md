@@ -1,6 +1,6 @@
 # On Becoming Difficult to Know
 
-There are answers that give a remarkably accurate account of one’s day while disclosing almost nothing about it.
+Ask me how my day went and, if I am so inclined, I can give you an accurate account of almost every hour and tell you next to nothing.
 
 I went to class. I got some work done. The food was all right. I met a friend on the way back.
 
@@ -14,15 +14,15 @@ But suppose somebody listens well. Suppose they remember to ask a second questio
 
 While I remain difficult to know, I retain a certain editorial authority over the explanations for my behaviour. My silence may be mistaken for composure, my indecision for discernment. If I let somebody get sufficiently close, they may eventually discover that on a particular evening I had very little of importance on my mind and was sulking because I had been left out of a photograph.
 
-It takes considerable trust to allow somebody to see how ordinary one’s reasons can be.
+I would have to trust someone quite deeply to let them see how ordinary my reasons can be.
 
 There is another loss. Once I have explained to someone exactly what would make me feel cared for, I can no longer enjoy the particular fantasy of their having discovered it unaided. The first time they remember, I may even discount the gesture. *Of course you did. I told you.*
 
-What an extraordinary qualification to attach to kindness. I will accept it provided you have acquired the knowledge required to practise it without any assistance from its principal beneficiary.
+My terms for accepting kindness are, upon inspection, absurd. You must acquire the knowledge required to practise it without any assistance from its principal beneficiary.
 
-I think often of the difference between the beginnings of a friendship and its later years. In the beginning we volunteer information of astonishing specificity. We explain which songs we skip, which teacher we were frightened of, how we take our tea. Years later we undergo changes of far greater consequence and neglect to inform the people closest to us. Then we feel the sting of being offered, with great affection, something that suited us three years ago.
+Early in a friendship we volunteer information of astonishing specificity. We explain which songs we skip, which teacher we were frightened of, how we take our tea. Years later we undergo changes of far greater consequence and neglect to inform the people closest to us. Then we feel the sting of being offered, with great affection, something that suited us three years ago.
 
-There should be a small allowance in every long friendship for reintroductions.
+Every long friendship ought to allow for the occasional reintroduction.
 
 I wish to keep certain rooms of my life entirely my own. Some experiences are still taking shape, and I have seen how easily an early explanation can harden around them. I like having a thought for a while before it has to survive the presence of another person. Privacy gives me that time.
 

@@ -23,3 +23,5 @@ I have one last request. When the person in the white coat comes out, whatever t
 Please let me be patient with them.
 
 We can resume the argument afterwards.
+
+P.S. I realise that, in the course of writing this complaint, I have once again ended up praying to You.

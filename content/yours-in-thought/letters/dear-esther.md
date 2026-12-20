@@ -2,13 +2,13 @@
 
 Dear Esther,
 
-There is a particular apology I owe you as a reader. I came away from your fig tree marvelling at how beautifully you had described the difficulty of choosing a life. It took me considerably longer to think about the girl sitting underneath it, hungry.
+There is a particular apology I owe you as a reader. I came away from your fig tree marvelling at how beautifully you had described the difficulty of choosing a life. Only later did I think about the girl sitting underneath it, hungry.
 
 I am sorry I admired the sentence before I attended to the hunger.
 
 There is a great deal else for which I want to say I am sorry. In English we use the same two words to accept responsibility and to sit beside somebody in the knowledge that we cannot go back and change a single thing. For a little while, will you allow me the second use?
 
-I am sorry about New York. It must have been exhausting to be unhappy in the middle of so much evidence, beautifully photographed and paid for, that you ought to be having the time of your life. The clothes, the lunches, the invitations, that extraordinary opportunity at a magazine. How do you tell someone who would give anything to be in your place that you can hardly bear to be there yourself?
+I am sorry about New York. It must have been exhausting to be unhappy in the middle of so much evidence, beautifully photographed and paid for, that you ought to be having the time of your life. The clothes, the lunches, the invitations, the summer at the magazine. How do you tell someone who would give anything to be in your place that you can hardly bear to be there yourself?
 
 I am sorry about the photograph in which you were supposed to be a poet. Someone had found you a rose to hold. A whole room seemed to know what a young woman with a future should look like, and you were expected to arrange your face accordingly. I wish somebody had put down the camera a little sooner.
 
@@ -22,7 +22,7 @@ I am sorry you came away from that first treatment wondering what terrible thing
 
 I keep thinking, too, of the girl at her father’s grave, finally able to cry. How many years a child can carry a funeral she was never taken to.
 
-And Joan. I have tried several times to write something here about Joan. Each time I find myself wanting to do what Dr Nolan did for you, to make it very clear that you did not cause her death. I am glad somebody was there to say it plainly. I am sorry you had to bury a person in whom you had recognised so much, even the things you wanted desperately to disown.
+And Joan. I have tried several times to write something here about Joan. Each time I come back to the words I am so glad Dr Nolan was there to say. You did not cause her death. I am sorry you had to bury a person in whom you had recognised so much, even the things you wanted desperately to disown.
 
 I promised you my thanks. I have been careful about where to put them. There is nothing in me that is grateful you had to go through any of this.
 

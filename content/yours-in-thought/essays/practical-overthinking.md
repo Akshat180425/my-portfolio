@@ -14,11 +14,11 @@ By evening you should have enough material to support three mutually exclusive c
 
 I am making fun of a very earnest part of myself. He is usually trying to prevent a repetition of something that once caught him entirely by surprise. He has made an understandable error in estimating the powers of anticipation. He believes that if he can arrange to feel a little of every possible disappointment in advance, the one that eventually arrives will find him adequately prepared.
 
-There is a curious defect in this insurance policy. The premium is payable on every disaster he can imagine, including the ones that never occur.
+One defect in the insurance policy merits a mention here. The premium is payable on every disaster he can imagine, including the ones that never occur.
 
 I like thinking things through. A decision sometimes improves enormously after a walk, a sheet of paper and the unwelcome discovery of an assumption on which the entire scheme depends. I am suspicious of advice to stop thinking, particularly from people who are eager for me to decide in their favour.
 
-So I have been trying to give the activity a job description.
+I propose, therefore, a job description.
 
 At the end of an honest half-hour, I would like to know something I did not know before, have a better question to ask, or have identified an action I am willing to take. Even the discovery that a decision can wait until Thursday is useful, provided I actually give Wednesday back to myself.
 
@@ -26,7 +26,7 @@ The difficult cases are those in which the next available piece of information b
 
 Occasionally the message turns out to mean exactly what I feared. This is the great annual festival of the overthinker. Preparations for the victory parade begin immediately. I was right. I knew it. Where would we have been if I had listened to that first friend?
 
-In roughly the same place, I suspect, with a better night’s sleep and a friend who was still taking my calls.
+In roughly the same place, with a better night’s sleep and a friend who was still taking my calls.
 
 I have read the preceding paragraphs several times. The opening may be a little unkind. I am particularly unsure about the word “amateur”. I sent the piece to a friend to ask if he thought it should stay.
 
