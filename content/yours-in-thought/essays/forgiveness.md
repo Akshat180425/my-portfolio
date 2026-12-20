@@ -16,13 +16,11 @@ Somebody asks a question. He hears himself answering it, already wishing the con
 
 I want to grant him, at the outset, the full sincerity of his remorse. It would be very easy to arrange for him to make excuses, complain about the severity of the consequences and thereby relieve the rest of us of the difficulty of taking his grief seriously. Let us give him the best apology he is capable of making and see what remains difficult afterwards.
 
-He call his friend and tells him what he said, who heard it, and what was asked afterwards. He resists the temptation to improve his account by attributing the revelation to a moment of absent-mindedness. He remembers the second in which he decided to go ahead.
+He calls his friend and tells him what he said, who heard it, and what was asked afterwards. He resists the temptation to improve his account by attributing the revelation to a moment of absent-mindedness. He remembers the second in which he decided to go ahead.
 
 What must it be like to discover that somebody who once came to you for consolation now needs it because of you? Your first instinct is to go to him. You know the way to his house, which side of the bed he will be sitting on, how long to sit beside him before asking a question. And now there is a chance that the sound of your voice at the door will make his evening worse.
 
 There is work he can do immediately. He asks his friend what, if anything, he would like said to the people who were there. With his consent, he goes back to them individually. He corrects the impression he created, asks them to keep the matter to themselves and accepts the embarrassment of telling a roomful of acquaintances, one at a time, that the story was never his to tell.
-
-He cannot tell how far it has travelled. He tells his friend that too.
 
 For a few days there is an odd comfort in having things to put right. There are calls to make and questions to answer. Each evening he can account for a little progress. Then comes a Tuesday on which he has done everything he has been asked to do. He wakes up as sorry as he was on Monday, with nowhere in particular to take it.
 
