@@ -15,7 +15,7 @@ import teachingPage from '../src/pages/teaching.mjs';
 import internshipPage from '../src/pages/internship.mjs';
 import collectionPage, { collections } from '../src/pages/collection.mjs';
 
-import { writing, sections, sectionPath } from '../src/data/prose.mjs';
+import { writing, sections, sectionPath, prosePageSize } from '../src/data/prose.mjs';
 import { prosePage, proseIndex } from '../src/pages/prose.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -53,7 +53,7 @@ for (const [kind, collection] of Object.entries(collections)) {
 }
 for (const [kind, entries] of Object.entries(writing)) {
   const section = sections[kind];
-  for (let page = 1; page <= Math.ceil(entries.length / collectionSize); page++) {
+  for (let page = 1; page <= Math.ceil(entries.length / prosePageSize); page++) {
     detailDocument('marginalia', sectionPath(kind, page), proseIndex(kind, page),
       `Yours, in Thought — ${section}${page > 1 ? ' · ' + page : ''}`, 'An attempt to think in sentences. ' + section + ' by Akshat Bawa.');
   }
@@ -73,9 +73,11 @@ for (const poem of poems) {
 }
 documents.push(['404.html', shell('home', notFoundPage())]);
 
-// Preserve links shared before collections changed from four to six per page.
+// Preserve links to former index pages when a collection's page size changes.
 // The browser carries a piece's fragment ID to the collection, which locates it.
 for (const [oldPath, target] of [
+  [sectionPath('essays', 2), sectionPath('essays')],
+  [sectionPath('letters', 3), sectionPath('letters', 2)],
   ['/marginalia/poems/page/3/', '/marginalia/poems/page/2/'],
   ['/marginalia/fragments/page/5/', '/marginalia/fragments/'],
   ['/marginalia/fragments/page/6/', '/marginalia/fragments/'],

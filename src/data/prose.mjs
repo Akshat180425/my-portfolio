@@ -1,9 +1,10 @@
 import { readFileSync, readdirSync } from 'node:fs';
-import { collectionPath, collectionSize } from './fragments.mjs';
+import { collectionPath } from './fragments.mjs';
 import { authorAnchor, otherReads, readingShelf } from './reading-shelf.mjs';
+import { compareBy } from '../utils/sort.mjs';
 
-// The order on the page is also the sequence for previous / next.
-const order = {
+// Only listed files are published. Titles determine their reading order.
+const published = {
   essays: [
     'how-much-did-i-choose', 'things-we-call-fate', 'forgiveness',
     'shared-silence', 'rehearsed-conversations', 'difficult-to-know',
@@ -29,6 +30,7 @@ const bookBySlug = {
 };
 
 export const root = 'yours-in-thought';
+export const prosePageSize = 12;
 export const sectionPath = (kind, page = 1) => collectionPath(kind === 'essays' ? root : root + '/letters', page);
 export const sections = { essays: 'Essays', letters: 'Letters to No One' };
 
@@ -42,13 +44,13 @@ function sourceBook(book) {
 
 function loadSection(kind) {
   const folder = new URL(`../../content/${root}/${kind}/`, import.meta.url);
-  const names = order[kind];
+  const names = published[kind];
   const files = readdirSync(folder).filter(f => f.endsWith('.md'));
   if (new Set(names).size !== names.length || files.length !== names.length ||
       names.some(name => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name))) {
-    throw new Error('Check files and reading order for ' + kind);
+    throw new Error('Check files and published slugs for ' + kind);
   }
-  return names.map((slug, i) => {
+  const entries = names.map(slug => {
     const file = readFileSync(new URL(slug + '.md', folder), 'utf8').trim().replaceAll('\r\n', '\n');
     const [heading, ...paragraphs] = file.split(/\n\s*\n/);
     const silent = slug === 'dear-obrien';
@@ -60,10 +62,12 @@ function loadSection(kind) {
     return {
       kind, slug, title, paragraphs, silent, source,
       href: `/marginalia/${root}/${slug}/`,
-      back: sectionPath(kind, 1 + Math.floor(i / collectionSize)),
       search: [title, ...paragraphs, source?.book, source?.author].filter(Boolean).join(' '),
     };
   });
+  return entries.sort(compareBy('title')).map((entry, i) => ({
+    ...entry, back: sectionPath(kind, 1 + Math.floor(i / prosePageSize)),
+  }));
 }
 
 export const writing = { essays: loadSection('essays'), letters: loadSection('letters') };

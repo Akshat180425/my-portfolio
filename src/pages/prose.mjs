@@ -1,5 +1,4 @@
-import { sections, sectionPath, writing, root } from '../data/prose.mjs';
-import { collectionSize } from '../data/fragments.mjs';
+import { sections, sectionPath, writing, root, prosePageSize } from '../data/prose.mjs';
 import { esc, arrow } from '../components/ui.mjs';
 import { readingTools } from '../components/reader.mjs';
 import { pagination } from '../components/writing.mjs';
@@ -8,10 +7,10 @@ const row = piece => `<a class="prose-row" data-entry="${piece.slug}" href="${pi
 
 export function proseIndex(kind, page) {
   const pieces = writing[kind];
-  const start = (page - 1) * collectionSize;
+  const start = (page - 1) * prosePageSize;
   const data = pieces.map(({ slug, search }) => ({ slug, search }));
   const letters = kind === 'letters';
-  return `<div class="collection-page prose-index wrap" data-collection="${kind}" data-page-size="${collectionSize}">
+  return `<div class="collection-page prose-index wrap" data-collection="${kind}" data-page-size="${prosePageSize}">
     <a class="text-link detail-back" href="/marginalia/">← Marginalia</a>
     <header class="collection-heading">
       <h1>Yours, <em>in Thought.</em></h1>
@@ -30,9 +29,9 @@ export function proseIndex(kind, page) {
     ${letters ? '<p class="letters-intro">To the living, the departed, the imagined, and the occasionally impossible.</p>' : ''}
     <h2 class="sr-only" tabindex="-1" id="collection-title">${sections[kind]}</h2>
     <p class="sr-only" id="collection-status" role="status"></p>
-    <div id="collection-results">${pieces.slice(start, start + collectionSize).map(row).join('')}</div>
+    <div id="collection-results">${pieces.slice(start, start + prosePageSize).map(row).join('')}</div>
     <div class="collection-empty" hidden><h3>No matching ${kind}.</h3><button class="text-link" data-reset-collection>Show all ${kind}</button></div>
-    <nav class="collection-pagination" aria-label="Collection pages">${pagination(letters ? root + '/letters' : root, page, Math.ceil(pieces.length / collectionSize))}</nav>
+    <nav class="collection-pagination" aria-label="Collection pages">${pagination(letters ? root + '/letters' : root, page, Math.ceil(pieces.length / prosePageSize))}</nav>
     <template id="collection-cards">${pieces.map(row).join('')}</template>
     <script id="collection-data" type="application/json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>
   </div>`;

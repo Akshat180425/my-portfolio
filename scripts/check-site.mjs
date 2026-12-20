@@ -3,8 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { basePath, origin } from '../src/config/site.mjs';
-import { identityEssay, sectionPath, writing } from '../src/data/prose.mjs';
-import { collectionSize } from '../src/data/fragments.mjs';
+import { identityEssay, sectionPath, writing, prosePageSize } from '../src/data/prose.mjs';
 import { bookStatus, otherReads, readingShelf } from '../src/data/reading-shelf.mjs';
 import { esc } from '../src/components/ui.mjs';
 
@@ -77,10 +76,16 @@ for (const [, anchor] of shelf.matchAll(/class="book b\d+" href="#([^"]+)"/g)) {
 }
 assert.equal(new Set(entries.map(p => p.href)).size, entries.length);
 for (const [kind, pieces] of Object.entries(writing)) {
-  for (let start = 0; start < pieces.length; start += collectionSize) {
-    const list = pageAt(sectionPath(kind, start / collectionSize + 1)).split('<template')[0];
+  const titles = pieces.map(piece => piece.title);
+  assert.deepEqual(titles, [...titles].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' })));
+  for (let start = 0; start < pieces.length; start += prosePageSize) {
+    const indexPath = sectionPath(kind, start / prosePageSize + 1);
+    const list = pageAt(indexPath).split('<template')[0];
+    assert.ok(list.includes(`data-page-size="${prosePageSize}"`));
     const rows = [...list.matchAll(/class="prose-row" data-entry="([^"]+)"/g)];
-    assert.deepEqual(rows.map(row => row[1]), pieces.slice(start, start + collectionSize).map(p => p.slug));
+    const expected = pieces.slice(start, start + prosePageSize);
+    assert.deepEqual(rows.map(row => row[1]), expected.map(p => p.slug));
+    for (const piece of expected) assert.equal(piece.back, indexPath);
   }
   for (const [i, p] of pieces.entries()) {
     const html = pageAt(p.href);
