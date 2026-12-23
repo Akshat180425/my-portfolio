@@ -75,6 +75,17 @@
 .unilic-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 75px; padding: 25px 0 65px; border-bottom: 1px solid var(--line); }
 .unilic-scope { border: 1px solid var(--line); background: var(--surface); padding: 38px; align-self: center; }
 .unilic-scope .large-note { font: italic 40px/1.2 var(--serif); color: var(--gold); margin-block: 25px; }
+.first-reads-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 5vw, 76px); }
+.first-reads-prose { display: grid; grid-template-rows: repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+.first-reads-prose a { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-block: 22px; border-top: 1px solid var(--line); }
+.first-reads-prose h3 { font-size: clamp(28px, 2.7vw, 38px); margin-top: 10px; text-wrap: balance; }
+.first-reads-prose a > span { font: 21px var(--sans); color: var(--gold); }
+.first-reads-prose a:hover h3, .first-reads-prose a:focus-visible h3 { color: var(--gold); }
+@media (max-width: 760px) {
+  .first-reads-grid { grid-template-columns: 1fr; gap: 24px; }
+  .first-reads-prose { grid-template-rows: auto; }
+}
+
 .writing-doors { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; padding-bottom: 70px; }
 .writing-doors > a { border-block: 1px solid var(--line); padding: 30px 0; }
 .writing-doors h2 { display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 40px; margin-block: 19px 12px; }

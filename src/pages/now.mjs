@@ -1,10 +1,11 @@
-import { identityEssay } from '../data/prose.mjs';
+import { identityEssay, writing } from '../data/prose.mjs';
 import { personal } from '../data/content.mjs';
 import { authorAnchor } from '../data/reading-shelf.mjs';
 import { currentBook, updated, displayDate } from '../data/present.mjs';
 import { pageHead, esc, link, eyebrow } from '../components/ui.mjs';
 
 export default function nowPage() {
+  const forgiveness = writing.essays.find(piece => piece.slug === 'forgiveness');
   return `${pageHead('08','Now','The present<br><em>chapter.</em>','A few things occupying my days, and a question I keep coming back to.')}
   <div class="now-dateline wrap"><span class="status-dot" aria-hidden="true"></span><p>Last updated <time datetime="${updated}">${displayDate(updated, false)}</time></p><span>IIT Ropar, India</span></div>
   <section class="now-body wrap">
@@ -13,10 +14,10 @@ export default function nowPage() {
         <p>I’m in the last year of my Mathematics and Computing degree at IIT Ropar. It’s strange how much of a place you come to know by heart in the time it takes to finish a degree.</p>
         ${link('/about/', 'A little about me')}
       </article>
-      <article>${eyebrow('02 / What I’m working on')}<h2>A first collection.</h2>
-        <p>I’m thinking about bringing my poems together in a collection. I keep imagining one particular turn of the page.</p>
-        <p>At the end of <em>Hijr</em>, the word “Lost” is part of a farewell. Turn the page and there it is again, this time as the title of the next poem.</p>
-        ${link('/marginalia/poems/', 'Read the poems')}
+      <article>${eyebrow('02 / What I’m working on')}<h2>The paragraph he deletes.</h2>
+        <p>I’ve been revising an essay about a man who betrays a friend’s confidence. In a message to that friend, he mentions how badly he’s been sleeping.</p>
+        <p>He knows his friend will put aside his own hurt to ask if he’s all right. So he deletes the paragraph. I keep thinking about how much care can go into a sentence nobody gets to read.</p>
+        ${link(forgiveness.href, esc(forgiveness.title))}
       </article>
       <article>${eyebrow('03 / What I’m learning')}<h2>Wheat, six months from now.</h2>
         <p>I’m studying finance, with a particular interest in futures and international markets. Imagine a miller in Cairo buying wheat for delivery in six months. How much difference could a forecast of rain in Kansas make to the price they’re willing to pay today?</p>

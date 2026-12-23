@@ -4,7 +4,7 @@ import { sectionPath } from './prose.mjs';
 // The Library is the single source of the book on Now.
 const shelf = Object.entries(readingShelf).find(([, books]) => books.current?.length);
 export const currentBook = shelf && { author: shelf[0], title: shelf[1].current[0] };
-export const updated = '2026-12-18';
+export const updated = '2026-12-23';
 
 // Newest first for items published together. Include only meaningful additions.
 export const additions = [
