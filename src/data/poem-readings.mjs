@@ -20,11 +20,11 @@ Woh aankhein jinhein teri deed ki aadat ho jaayegi,
 Woh aankhein tere qaabil hon,
 Woh honth jinhein tere rukhsaar choomne ka haq ho,
 Woh honth tere qaabil hon,
-Woh haath jo teri mulaayam zulfon ka safar kare,
+Woh haath jo teri mulaayam zulfon ka safar karein,
 Woh haath tere qaabil hon,
 Magar un haathon ko ek martaba dekhna zaroor chaahoonga main,
 Dhoondhoonga lakeerein do jaa kar milti kahaan hain,
-Jis ke kaaran mera pindaar imroz zinda nahin,
+Jiske kaaran mera pindaar imroz zinda nahin,
 Jaanoonga woh kali jaa kar khilti kahaan hai.
 Ye bhare safar-e-aalam jhooth ko sach maana hai,
 Zara aur jata loonga, tera sukoon barkaraar rahe,
@@ -47,7 +47,7 @@ Main hijr apna loonga, tera sukoon barkaraar rahe.`,
   'aaj-aur-kal': {
     roman: `Aaj ki mulaaqaaton aur kal ki yaadon mein,
 Ye aaj-kal ka waqt kuch is tarah beeta hai,
-Ki waqt ke baare mein mein socha toh waqt ka ikhtiyaar na raha,
+Ki waqt ke baare mein socha toh waqt ka ikhtiyaar na raha,
 Aur waqt ke is khel mein waqt se na haara ho,
 Aisa hamaare dil ka koi taar na raha.
 
@@ -83,7 +83,7 @@ Par shabdon ke dhaagon mein dil ki baaton ko piroya jaa nahin sakta.
 Aur humein toh lagta hai aap ek ajoobe se kam nahin,
 Kyonki itna bada dil ek seene mein samaa nahin sakta.
 
-Ki kitne khaas ho aap hamaare liye, hum bata nahin sakte,
+Ki kitne khaas hain aap hamaare liye, hum bata nahin sakte,
 Kya sthaan hamaari zindagi mein, aap ko ye jata nahin sakte,
 Taras rahe hain sang aapke ek-ek pal bitaane ko,
 Par bheege is mausam ke chalte, aankhein tak mila nahin sakte.
@@ -111,7 +111,7 @@ Din ko raat keh kar toh dekho.
 Ki baadalon ke peechhe se jab chaand hamaari or jhaank raha tha,
 The sab dekh rahe — kaise chaandni yaamini ko gulzaar karti,
 Khoobsoorati aisi ki nainon ko ye bebas aur laachaar karti,
-Aur hum soch rahe the ki ’gar tum na hoti,
+Aur hum soch rahe the ki ’gar tum na hotiin,
 Toh hamaari aankhein bhi shaayad chaand ka intezaar kartiin.
 In aankhon ki shiddat ka kabhi humein kuch uphaar toh do,
 Ki ek dafaa apne chehre ka pyaar bhara deedaar toh do,
@@ -165,7 +165,7 @@ Woh khud bhi kho jaata hai.
 Faqat nazrein mila lene se hamaari baatein ho jaati hain,
 Woh bheegi hon ’gar toh aankhein uski bhi ro jaati hain.
 Ki woh samajh jaata hai mujhe, padh leta hai mujhe,
-Jab kabhi mere haath kapkapaate,
+Jab kabhi mere haath kampkampaate,
 Jab kabhi hum nigaahein churaate,
 Kaash hum aisa kisi ke liye keh paate.
 
@@ -177,7 +177,7 @@ Unhein bhi hamaari aadat hua karti thi.
 Lekin ab mukhtalif ho chuki hain raahein,
 Aur sabr itna ho chala hai ki hum shikwe bhi bhoole jaate hain,
 Roothna ho bhi agar toh khud hi se rooth jaate hain,
-Ye tasalli toh hoti hai ki vaapis manaane aayenge,
+Ye tasalli toh hoti hai ki vaapas manaane aayenge,
 Haan dil se toh shaayad hum bhi nahin, par kisi bahaane aayenge.
 Ki manaane ka jinhein ilm tha, unhone toh rasta mod liya,
 Unhein dooriyaan bhaane lagin, humne waqt maangna chhod diya.
@@ -253,7 +253,7 @@ Hai yahi jeevan musaafir.
 
 Hai jo tere saamne, yeh andhera hi ujaala hai,
 Is hi ki parastish mein toh, har koi matwaala hai.
-Kadam-kadam par, pag pag par, tujhe khud ka deep jalaana hai,
+Kadam-kadam par, pag-pag par, tujhe khud ka deep jalaana hai,
 Hai yahi jeevan musaafir,
 Ye ghaav tera shringaar hain, na tujhko marham lagaana hai.
 
@@ -282,11 +282,11 @@ Saansein ruk gayin aur na rukne ki ek wajah de gayin,
 Humne sab jeet liya magar dil kho baithe.
 Is qadr kho gaye hum uski nigaahon mein
 Ki hamaari nigaahon ne palkon se na milne ki iltija ki,
-Par palkein mili jab, toh aankhein bhar aayin,
+Par palkein miliin jab, toh aankhein bhar aayin,
 Aur woh chehra sadaa muskuraaye ye dua ki.
 Kuch toh nasha tha uski gehri aankhon mein,
 Dil ki banjar zameen ko woh bhigone sa laga,
-Ye dil bhi naa-samajh hosh gawa baitha,
+Ye dil bhi naa-samajh hosh ganwa baitha,
 Aur naye-naye khwaab pirone sa laga.
 Muddaton sa woh ek pal us nashe mein behka hua
 Jab beet gaya toh unhi aankhon mein aaina dikha,
@@ -304,11 +304,11 @@ Aisa laga jaise kuch hone sa laga.`,
   rooh: {
     roman: `Na chaahte hue bhi aaj ek aisa mod aaya hai,
 Kaise sawaalon mein na jaane in palkon ki chhaaya hai.
-Boli ki jinhein in aankhon mein itne aadar se basaaya hai,
+Boliin ki jinhein in aankhon mein itne aadar se basaaya hai,
 Unhein ittilaah toh karo ki hamaara kya kiraaya hai.
 
 Dil ne jab suna toh dauda chala aaya,
-Aur bola ki mujh mein bhi toh yahi dal samaaya hai.
+Aur bola ki mujhmein bhi toh yahi dal samaaya hai.
 Haq toh mera bhi aakhir theek utna hi in par banta hai,
 Ki muqaam de kar, makaan de kar, maine bhi kya hi kamaaya hai.
 
@@ -319,7 +319,7 @@ Mere ghar ki bhi toh tum mujhko koi keemat adaa karo.
 
 Ab rooh akad kar khadi hui, aur boli kya tum kehte ho,
 Bhoolo mat ki tum sab yahaan meri hi khaatir rehte ho.
-Jinsai main hoon, unse kyon tum saude ki maaya karte ho,
+Jinse main hoon, unse kyon tum saude ki maaya karte ho,
 Is harkat se kyon tum mere apnon ko paraaya karte ho.
 
 Chalo maan tumhaara rakh leti hoon, unko paighaam ye deti hoon,

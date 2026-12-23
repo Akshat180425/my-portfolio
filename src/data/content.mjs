@@ -114,7 +114,7 @@ export const libraryNotes = {
   'William Shakespeare': { type: 'quote', text: 'Cowards die many times before their deaths; the valiant never taste of death but once.', attribution: 'Julius Caesar · Act II, Scene II', source: 'https://www.folger.edu/explore/shakespeares-works/julius-caesar/read/2/2/' },
   'Leo Tolstoy': { type: 'question', text: 'Which small, ordinary choices quietly become the shape of a life?' },
   'Miguel de Cervantes': { type: 'question', text: 'When does imagination help us see, and when does it keep us from seeing?' },
-  'Oscar Wilde': { type: 'quote', text: 'we are all in the gutter, but some of us are looking at the stars.', attribution: 'Lord Darlington in Lady Windermere’s Fan · Act III', source: 'https://www.gutenberg.org/cache/epub/790/pg790-images.html' },
+  'Oscar Wilde': { type: 'quote', text: '[W]e are all in the gutter, but some of us are looking at the stars.', attribution: 'Lord Darlington in Lady Windermere’s Fan · Act III', source: 'https://www.gutenberg.org/cache/epub/790/pg790-images.html' },
   'George R. R. Martin': { type: 'quote', text: "Can a man still be brave if he's afraid?", attribution: 'A Game of Thrones · Bran I', source: 'https://openlibrary.org/books/OL31979920M/A_Game_of_Thrones' },
 };
 
