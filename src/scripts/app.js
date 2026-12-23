@@ -67,25 +67,21 @@
     });
   }
 
-  // Choose once per visit, never on a timer while someone is reading.
+  // Keep the selected line on every visit until the reader asks for another.
   const featuredSlot = document.querySelector('[data-featured-slot]');
   const featuredTemplate = document.querySelector('[data-featured-lines]');
-  if (featuredSlot && featuredTemplate) {
+  const nextLine = document.querySelector('[data-next-line]');
+  if (featuredSlot && featuredTemplate && nextLine) {
     const cards = [...featuredTemplate.content.children];
-    let previous = '';
-    try { previous = sessionStorage.getItem('marginalia-last-line') || ''; } catch {}
-    const pickLine = (announce = false) => {
-      const candidates = cards.filter(card => card.dataset.featuredLine !== previous);
-      const choice = (candidates.length ? candidates : cards)[Math.floor(Math.random() * (candidates.length || cards.length))];
+    nextLine.hidden = cards.length < 2;
+    nextLine.addEventListener('click', () => {
+      const current = featuredSlot.firstElementChild.dataset.featuredLine;
+      const candidates = cards.filter(card => card.dataset.featuredLine !== current);
+      const choice = candidates[Math.floor(Math.random() * candidates.length)];
       if (!choice) return;
-      previous = choice.dataset.featuredLine;
       featuredSlot.replaceChildren(choice.cloneNode(true));
-      try { sessionStorage.setItem('marginalia-last-line', previous); } catch {}
-      if (announce) document.querySelector('[data-featured-status]').textContent = choice.querySelector('blockquote').textContent;
-    };
-    pickLine();
-    const next = document.querySelector('[data-next-line]');
-    if (next) { next.hidden = false; next.addEventListener('click', () => pickLine(true)); }
+      document.querySelector('[data-featured-status]').textContent = choice.querySelector('blockquote').textContent;
+    });
   }
 
   document.querySelectorAll('[data-artist]').forEach(button => button.addEventListener('click', () => {
