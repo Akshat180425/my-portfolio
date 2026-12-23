@@ -13,7 +13,7 @@ function startingPoints() {
   const choices = [
     ['An essay', writing.essays.find(piece => piece.slug === 'forgiveness')],
     ['A letter', writing.letters.find(piece => piece.slug === 'dear-kafka')],
-    ['A lighter read', writing.essays.find(piece => piece.slug === 'practical-overthinking')],
+    ['A lighter read', writing.essays.find(piece => piece.slug === 'ambition-vs-insecurity')],
   ];
 
   return `<section class="poetry-collection first-reads wrap" aria-labelledby="first-reads-title">
