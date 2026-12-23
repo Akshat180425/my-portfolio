@@ -8,7 +8,7 @@ The last thing either of us had said was quite ordinary. There was a little laug
 
 I wish I had left you in charge of that moment.
 
-Instead I became conscious of my hands. One of them, acting on instructions I can only describe as unfortunate, reached for the phone. I checked the time. The information was of no conceivable use to either of us. Yet the moment I announced it we found ourselves in possession of an evening that was getting late, a road that would take a while, a perfectly reasonable set of arrangements for leaving.
+Instead I became conscious of my hands. One of them, acting on instructions I can only describe as unfortunate, reached for the phone. I checked the time. The information was of no conceivable use to either of us. Yet the moment I announced it, we found ourselves in possession of an evening that was getting late, a road that would take a while, a perfectly reasonable set of arrangements for leaving.
 
 It is alarming how efficiently two people can organise their departure from a place where they would both have liked to stay.
 

@@ -12,11 +12,11 @@ When something difficult happens to us, there is generally a well-meaning indivi
 
 If there is a lesson intended for me, surely we could arrange for me to bear the cost of the tuition.
 
-I have met people whose faith allows them to sit through an entire night beside a stranger. I have met others who arrive at much the same chair carrying a flask of tea and serious doubts about Your existence. On the question of which of these people has understood You better I should be quite content to let the stranger decide.
+I have met people whose faith allows them to sit through an entire night beside a stranger. I have met others who arrive at much the same chair carrying a flask of tea and serious doubts about Your existence. On the question of which of these people has understood You better, I should be quite content to let the stranger decide.
 
 And yet I continue to bring You names. Sometimes it is all I do. The elaborate sentences I can prepare for an argument with You desert me when it comes to asking for something. I say a person’s name, as though You might need help locating them, and for a little while I allow myself to believe that somewhere there is an attention large enough to hold everything I have been unable to do for them.
 
-Perhaps this is an exceedingly convenient use of You. There is a danger that having placed a matter in Your hands I will feel at liberty to withdraw my own. If ever You find me doing that, I would welcome a fairly unambiguous interruption.
+Perhaps this is an exceedingly convenient use of You. There is a danger that, having placed a matter in Your hands, I will feel at liberty to withdraw my own. If ever You find me doing that, I would welcome a fairly unambiguous interruption.
 
 I have one last request. When the person in the white coat comes out, whatever the five words turn out to be, help me remember them accurately. Somebody at home will be waiting for a call. They will want details. They will ask the same thing several times.
 

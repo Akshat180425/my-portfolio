@@ -30,7 +30,7 @@ I like the first statistic. It arrives fully dressed for a presentation. It has 
 
 Sometimes we don’t. If I am responsible for counting how many passengers across the station waited too long yesterday, I want the totals. If I am deciding where to send a particular passenger, I want to know what he needs. If I am about to reward one clerk and reprimand the other, I have rather more work to do. Who handles the difficult changes? Does one clerk have a printer that jams? What happened on the other six days of the week?
 
-I could even be wrong about my own queue. Yesterday’s seventy-five per cent success rate on changes tell me little about the family now standing at B with a folder full of documents. The train, meanwhile, has begun to take an active interest in the length of my analysis.
+I could even be wrong about my own queue. Yesterday’s seventy-five per cent success rate on changes tells me little about the family now standing at B with a folder full of documents. The train, meanwhile, has begun to take an active interest in the length of my analysis.
 
 The most seductive statistic in a room is often the one that allows the discussion to end at a point favourable to the person presenting it. I would like to claim I notice this equally often when I am that person. I have insufficient data.
 

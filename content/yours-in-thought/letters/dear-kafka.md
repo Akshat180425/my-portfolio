@@ -4,7 +4,7 @@ Dear Mr Kafka,
 
 I would have written sooner, but I was under the impression that permission was required.
 
-I made enquiries. Two departments have written to assure me that the other is competent to grant it. The gentleman at the first desk was kind enough to draw a map on the reverse of my application. I have since been informed that an application with writing on the reverse is inadmissible.
+I made enquiries. Two departments have each written to assure me that the other is competent to grant it. The gentleman at the first desk was kind enough to draw a map on the reverse of my application. I have since been informed that an application with writing on the reverse is inadmissible.
 
 I am writing on a fresh sheet. I hope you appreciate the risk.
 

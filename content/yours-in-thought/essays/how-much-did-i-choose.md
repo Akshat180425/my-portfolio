@@ -8,7 +8,7 @@ Consider something as apparently innocent as a favourite song. I can tell you wi
 
 I chose the song this evening. A rather large committee, most of its members entirely unaware of the appointment, helped choose the ears.
 
-The difficulty becomes more interesting when I move from taste to conviction. I like to believe I have arrived at my principles by an honest examination of the evidence. Curiously, some of the evidence came to me as a child, at a height from which an adult appeared to occupy most of the known universe. I knew the expression that followed a lie long before I could offer a coherent objection to lying. Years later, armed with a vocabulary and a few books, I supplied the objection.
+The difficulty becomes more interesting when I move from taste to conviction. I like to believe I have arrived at my principles by an honest examination of the evidence. Curiously, some of the evidence came to me when I was a child, at a height from which an adult appeared to occupy most of the known universe. I knew the expression that followed a lie long before I could offer a coherent objection to lying. Years later, armed with a vocabulary and a few books, I supplied the objection.
 
 Does the chronology invalidate it?
 

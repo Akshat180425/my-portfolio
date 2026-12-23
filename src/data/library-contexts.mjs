@@ -13,7 +13,7 @@ export const libraryContexts = {
   'Albert Camus': {
     work: 'The Myth of Sisyphus · the closing image',
     paragraphs: [
-      'Sisyphus is condemned by the gods to push a rock up a mountain, only to watch it roll down and begin again. Camus ends his essay with this figure after exploring the absurd: the conflict between our desire for meaning and a world that offers no final answer.',
+      'The gods condemn Sisyphus to push a rock up a mountain. Each time it rolls back down, he must begin again. Camus ends his essay with this figure after exploring the absurd: the conflict between our desire for meaning and a world that offers no final answer.',
       'He draws particular attention to the descent, when Sisyphus walks back toward the rock and knows the full shape of his fate. The punishment continues, yet Camus locates a kind of freedom in that consciousness and refusal to be inwardly defeated. The happiness of the final line belongs to this lucid revolt, without a promise that the task will end.',
     ],
     sources: [{ label: 'Stanford Encyclopedia of Philosophy · Camus, §3.4', url: 'https://plato.stanford.edu/entries/camus/' }],
@@ -45,7 +45,7 @@ export const libraryContexts = {
   'George R. R. Martin': {
     work: 'A Game of Thrones · Bran I',
     paragraphs: [
-      'Bran asks his father this question after witnessing an execution. On the ride home, Robb and Jon have disagreed about the condemned man: one sees bravery in how he died, while the other sees fear. Ned’s answer allows courage to exist precisely where fear is present.',
+      'Bran asks his father this question after witnessing an execution. On the ride home, Robb and Jon disagree about the condemned man. One sees bravery in how he died, while the other sees fear. Ned’s answer allows courage to exist precisely where fear is present.',
       'Placed in this opening chapter, the exchange makes bravery part of a child’s education in judgement and responsibility. It begins with an unsettling human scene, before it can become a reassuring maxim.',
     ],
     sources: [{ label: 'A Game of Thrones · publisher’s opening-chapter excerpt', url: 'https://www.penguinrandomhouseretail.com/book/?isbn=9780553381689' }],

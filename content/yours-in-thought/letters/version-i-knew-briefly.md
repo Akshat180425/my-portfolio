@@ -2,7 +2,7 @@
 
 Dear almost stranger,
 
-If I were asked for a photograph of you I would have difficulty choosing one. You occupied my face for a while, and I doubt anybody going through the photographs in order would know where to stop.
+If I were asked for a photograph of you, I would have difficulty choosing one. You occupied my face for a while, and I doubt anybody going through the photographs in order would know where to stop.
 
 I could identify you by your handwriting. You were in a tremendous hurry to get to the end of a line. The words climbed slightly towards the right and, when you ran out of room, you turned the notebook sideways and finished the sentence along the edge. You appeared to be under the impression that paper was scarce and the future plentiful.
 

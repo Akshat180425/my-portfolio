@@ -10,7 +10,7 @@ This time I tried to arrive a little earlier. I went back as far as the pin.
 
 What a small, domestic instrument with which to fasten one life to another. Your grandmother, afraid of what might happen if you were allowed to go about freely, attached your dress to hers. I remember finding the episode funny. You are a very good storyteller. It took another reading to notice how much ingenuity was required of you simply to leave a chair.
 
-Then there were the books from upstairs, an evening at the opera, the mortifying courage of appearing before a man with a bundle of your belongings. Long before the Dreamer met you by the railing you had already done something that frightens a good many adults. You had made your wishes unmistakable and given another human being the power to disappoint you.
+Then there were the books from upstairs, an evening at the opera, the mortifying courage of appearing before a man with a bundle of your belongings. Long before the Dreamer met you by the railing, you had already done something that frightens a good many adults. You had made your wishes unmistakable and given another human being the power to disappoint you.
 
 How strange that I treated all of this as background information for the real event, which was to be his falling in love.
 

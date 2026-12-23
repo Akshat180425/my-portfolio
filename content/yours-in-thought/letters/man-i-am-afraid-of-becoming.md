@@ -8,7 +8,7 @@ I imagine you are punctual, well informed and very difficult to get on the telep
 
 I am quite prepared to forgive you the book. I am writing about the telephone.
 
-There is a particular conversation I am afraid you will have one evening. Somebody younger will call to tell you a rather long story. A friend has said something in front of other people. There has been an argument. There is a small, apparently irrelevant detail about where everybody was sitting which the caller keeps returning to in painstaking detail.
+There is a particular conversation I am afraid you will have one evening. Somebody younger will call to tell you a rather long story. A friend has said something in front of other people. There has been an argument. The caller keeps returning to one small, apparently irrelevant detail about where everybody was sitting.
 
 You will understand the situation in the first forty seconds. By the end of the second minute you will have identified the error, proposed a remedy and begun, very discreetly, to answer an email.
 
